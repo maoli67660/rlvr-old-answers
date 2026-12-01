@@ -1,0 +1,47 @@
+{
+ "mode": "truncate",
+ "sets": [],
+ "n": 1,
+ "temp": 0,
+ "top_p": 1,
+ "max_tokens": 1,
+ "max_model_len": 4096,
+ "dtype": "bfloat16",
+ "seed": 0,
+ "vllm_spec": "vllm",
+ "timeout_min": 120,
+ "fracs": [
+  0.25,
+  0.5,
+  0.75
+ ],
+ "samples_per_problem": 2,
+ "jobs": [
+  {
+   "model": "unsloth/Meta-Llama-3.1-8B",
+   "template": "abel",
+   "tag": "trunc_llama_base",
+   "samples": "gs://BUCKET/probe/llama_base.jsonl"
+  },
+  {
+   "model": "hkust-nlp/Llama-3.1-8B-SimpleRL-Zoo",
+   "template": "abel",
+   "tag": "trunc_llama_rl",
+   "samples": "gs://BUCKET/probe/llama_rl.jsonl"
+  },
+  {
+   "model": "deepseek-ai/deepseek-math-7b-base",
+   "template": "qwen-boxed",
+   "tag": "trunc_ds_base",
+   "samples": "gs://BUCKET/probe/ds_base.jsonl",
+   "tokenizer": "tokenizers/deepseek-math-7b-base"
+  },
+  {
+   "model": "hkust-nlp/DeepSeek-Math-7B-SimpleRL-Zoo",
+   "template": "qwen-boxed",
+   "tag": "trunc_ds_rl",
+   "samples": "gs://BUCKET/probe/ds_rl.jsonl",
+   "tokenizer": "tokenizers/deepseek-math-7b-simplerl"
+  }
+ ]
+}

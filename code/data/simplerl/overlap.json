@@ -1,0 +1,7336 @@
+{
+ "simplelr_abel_level3to5": {
+  "n_train": 8523,
+  "hits": {
+   "psimple-1": [
+    "math_p_simple",
+    99.9,
+    7276
+   ],
+   "psimple-2": [
+    "math_p_simple",
+    99.4,
+    5814
+   ],
+   "psimple-3": [
+    "math_p_simple",
+    99.3,
+    6611
+   ],
+   "psimple-5": [
+    "math_p_simple",
+    97.9,
+    4581
+   ],
+   "psimple-6": [
+    "math_p_simple",
+    97.9,
+    6484
+   ],
+   "psimple-8": [
+    "math_p_simple",
+    98.9,
+    4339
+   ],
+   "psimple-9": [
+    "math_p_simple",
+    99.3,
+    3831
+   ],
+   "psimple-10": [
+    "math_p_simple",
+    99.1,
+    433
+   ],
+   "psimple-11": [
+    "math_p_simple",
+    97.2,
+    7947
+   ],
+   "psimple-13": [
+    "math_p_simple",
+    99.6,
+    6459
+   ],
+   "psimple-14": [
+    "math_p_simple",
+    99.5,
+    549
+   ],
+   "psimple-15": [
+    "math_p_simple",
+    98.9,
+    7937
+   ],
+   "psimple-16": [
+    "math_p_simple",
+    99.1,
+    5275
+   ],
+   "psimple-17": [
+    "math_p_simple",
+    97.3,
+    2340
+   ],
+   "psimple-18": [
+    "math_p_simple",
+    98.4,
+    1303
+   ],
+   "psimple-19": [
+    "math_p_simple",
+    94.6,
+    4227
+   ],
+   "psimple-20": [
+    "math_p_simple",
+    98.0,
+    6899
+   ],
+   "psimple-22": [
+    "math_p_simple",
+    96.9,
+    4891
+   ],
+   "psimple-25": [
+    "math_p_simple",
+    94.9,
+    5189
+   ],
+   "psimple-242": [
+    "math_p_simple",
+    99.4,
+    5751
+   ],
+   "psimple-243": [
+    "math_p_simple",
+    98.9,
+    2705
+   ],
+   "psimple-245": [
+    "math_p_simple",
+    95.8,
+    5634
+   ],
+   "psimple-246": [
+    "math_p_simple",
+    98.5,
+    7422
+   ],
+   "psimple-249": [
+    "math_p_simple",
+    99.7,
+    2438
+   ],
+   "psimple-250": [
+    "math_p_simple",
+    98.4,
+    2965
+   ],
+   "psimple-254": [
+    "math_p_simple",
+    99.5,
+    1218
+   ],
+   "psimple-256": [
+    "math_p_simple",
+    97.8,
+    5653
+   ],
+   "psimple-259": [
+    "math_p_simple",
+    98.9,
+    5135
+   ],
+   "psimple-262": [
+    "math_p_simple",
+    98.7,
+    3156
+   ],
+   "psimple-267": [
+    "math_p_simple",
+    99.3,
+    6591
+   ],
+   "psimple-270": [
+    "math_p_simple",
+    98.8,
+    5382
+   ],
+   "psimple-271": [
+    "math_p_simple",
+    99.1,
+    3867
+   ],
+   "psimple-282": [
+    "math_p_simple",
+    95.9,
+    1474
+   ],
+   "psimple-283": [
+    "math_p_simple",
+    99.2,
+    2970
+   ],
+   "psimple-289": [
+    "math_p_simple",
+    98.9,
+    1302
+   ],
+   "psimple-293": [
+    "math_p_simple",
+    98.1,
+    1929
+   ],
+   "psimple-304": [
+    "math_p_simple",
+    99.4,
+    1763
+   ],
+   "psimple-325": [
+    "math_p_simple",
+    98.3,
+    3255
+   ],
+   "psimple-340": [
+    "math_p_simple",
+    97.7,
+    2151
+   ],
+   "psimple-341": [
+    "math_p_simple",
+    99.5,
+    2234
+   ],
+   "psimple-366": [
+    "math_p_simple",
+    99.1,
+    6869
+   ],
+   "psimple-485": [
+    "math_p_simple",
+    99.3,
+    1276
+   ],
+   "psimple-491": [
+    "math_p_simple",
+    97.1,
+    6716
+   ],
+   "psimple-497": [
+    "math_p_simple",
+    98.8,
+    782
+   ],
+   "psimple-498": [
+    "math_p_simple",
+    94.9,
+    3360
+   ],
+   "psimple-506": [
+    "math_p_simple",
+    99.3,
+    6885
+   ],
+   "psimple-509": [
+    "math_p_simple",
+    98.0,
+    132
+   ],
+   "psimple-513": [
+    "math_p_simple",
+    99.6,
+    5853
+   ],
+   "psimple-528": [
+    "math_p_simple",
+    98.7,
+    7015
+   ],
+   "psimple-552": [
+    "math_p_simple",
+    96.8,
+    3341
+   ],
+   "psimple-555": [
+    "math_p_simple",
+    92.5,
+    5547
+   ],
+   "psimple-569": [
+    "math_p_simple",
+    99.1,
+    4524
+   ],
+   "psimple-575": [
+    "math_p_simple",
+    99.0,
+    494
+   ],
+   "psimple-600": [
+    "math_p_simple",
+    98.8,
+    5570
+   ],
+   "psimple-607": [
+    "math_p_simple",
+    99.5,
+    7036
+   ],
+   "psimple-626": [
+    "math_p_simple",
+    98.6,
+    1876
+   ],
+   "psimple-636": [
+    "math_p_simple",
+    99.3,
+    988
+   ],
+   "psimple-640": [
+    "math_p_simple",
+    98.9,
+    3375
+   ],
+   "psimple-725": [
+    "math_p_simple",
+    99.3,
+    224
+   ],
+   "psimple-728": [
+    "math_p_simple",
+    99.0,
+    3907
+   ],
+   "psimple-729": [
+    "math_p_simple",
+    99.5,
+    2335
+   ],
+   "psimple-734": [
+    "math_p_simple",
+    99.4,
+    7366
+   ],
+   "psimple-736": [
+    "math_p_simple",
+    98.7,
+    2465
+   ],
+   "psimple-737": [
+    "math_p_simple",
+    99.7,
+    8256
+   ],
+   "psimple-739": [
+    "math_p_simple",
+    99.7,
+    984
+   ],
+   "psimple-741": [
+    "math_p_simple",
+    98.3,
+    1560
+   ],
+   "psimple-743": [
+    "math_p_simple",
+    93.3,
+    2221
+   ],
+   "psimple-744": [
+    "math_p_simple",
+    98.8,
+    3892
+   ],
+   "psimple-746": [
+    "math_p_simple",
+    96.5,
+    5766
+   ],
+   "psimple-748": [
+    "math_p_simple",
+    98.9,
+    7269
+   ],
+   "psimple-749": [
+    "math_p_simple",
+    98.9,
+    7290
+   ],
+   "psimple-750": [
+    "math_p_simple",
+    99.0,
+    8513
+   ],
+   "psimple-751": [
+    "math_p_simple",
+    99.1,
+    4235
+   ],
+   "psimple-757": [
+    "math_p_simple",
+    98.7,
+    4054
+   ],
+   "psimple-759": [
+    "math_p_simple",
+    98.5,
+    5147
+   ],
+   "psimple-760": [
+    "math_p_simple",
+    98.6,
+    6784
+   ],
+   "psimple-763": [
+    "math_p_simple",
+    99.8,
+    2216
+   ],
+   "psimple-765": [
+    "math_p_simple",
+    96.1,
+    2686
+   ],
+   "psimple-794": [
+    "math_p_simple",
+    99.0,
+    4968
+   ],
+   "psimple-847": [
+    "math_p_simple",
+    97.0,
+    419
+   ],
+   "psimple-966": [
+    "math_p_simple",
+    98.8,
+    7917
+   ],
+   "psimple-968": [
+    "math_p_simple",
+    99.2,
+    3634
+   ],
+   "psimple-969": [
+    "math_p_simple",
+    98.5,
+    5716
+   ],
+   "psimple-971": [
+    "math_p_simple",
+    97.3,
+    2939
+   ],
+   "psimple-974": [
+    "math_p_simple",
+    96.6,
+    679
+   ],
+   "psimple-975": [
+    "math_p_simple",
+    99.8,
+    6628
+   ],
+   "psimple-976": [
+    "math_p_simple",
+    99.3,
+    5492
+   ],
+   "psimple-978": [
+    "math_p_simple",
+    99.4,
+    7104
+   ],
+   "psimple-980": [
+    "math_p_simple",
+    99.4,
+    3081
+   ],
+   "psimple-981": [
+    "math_p_simple",
+    99.4,
+    7388
+   ],
+   "psimple-982": [
+    "math_p_simple",
+    99.3,
+    5465
+   ],
+   "psimple-983": [
+    "math_p_simple",
+    98.3,
+    357
+   ],
+   "psimple-985": [
+    "math_p_simple",
+    98.3,
+    7754
+   ],
+   "psimple-987": [
+    "math_p_simple",
+    99.2,
+    5560
+   ],
+   "psimple-990": [
+    "math_p_simple",
+    97.0,
+    175
+   ],
+   "psimple-991": [
+    "math_p_simple",
+    99.2,
+    7330
+   ],
+   "psimple-994": [
+    "math_p_simple",
+    97.3,
+    7685
+   ],
+   "psimple-995": [
+    "math_p_simple",
+    96.4,
+    6773
+   ],
+   "psimple-996": [
+    "math_p_simple",
+    98.1,
+    5536
+   ],
+   "psimple-997": [
+    "math_p_simple",
+    96.6,
+    7400
+   ],
+   "psimple-1005": [
+    "math_p_simple",
+    98.9,
+    2947
+   ],
+   "psimple-1020": [
+    "math_p_simple",
+    97.8,
+    866
+   ],
+   "psimple-1206": [
+    "math_p_simple",
+    93.9,
+    3533
+   ],
+   "psimple-1210": [
+    "math_p_simple",
+    98.4,
+    1402
+   ],
+   "psimple-1211": [
+    "math_p_simple",
+    98.5,
+    5101
+   ],
+   "psimple-1213": [
+    "math_p_simple",
+    97.3,
+    4346
+   ],
+   "psimple-1214": [
+    "math_p_simple",
+    98.3,
+    2599
+   ],
+   "psimple-1215": [
+    "math_p_simple",
+    96.9,
+    903
+   ],
+   "psimple-1216": [
+    "math_p_simple",
+    96.5,
+    5587
+   ],
+   "psimple-1219": [
+    "math_p_simple",
+    99.7,
+    8486
+   ],
+   "psimple-1220": [
+    "math_p_simple",
+    98.4,
+    3810
+   ],
+   "psimple-1221": [
+    "math_p_simple",
+    99.0,
+    3753
+   ],
+   "psimple-1222": [
+    "math_p_simple",
+    97.8,
+    304
+   ],
+   "psimple-1223": [
+    "math_p_simple",
+    98.3,
+    3445
+   ],
+   "psimple-1224": [
+    "math_p_simple",
+    96.8,
+    3713
+   ],
+   "psimple-1226": [
+    "math_p_simple",
+    97.2,
+    7244
+   ],
+   "psimple-1227": [
+    "math_p_simple",
+    97.7,
+    2735
+   ],
+   "psimple-1228": [
+    "math_p_simple",
+    97.7,
+    7695
+   ],
+   "psimple-1229": [
+    "math_p_simple",
+    93.8,
+    7139
+   ],
+   "psimple-1230": [
+    "math_p_simple",
+    98.4,
+    698
+   ],
+   "psimple-1688": [
+    "math_p_simple",
+    95.5,
+    7213
+   ],
+   "psimple-1689": [
+    "math_p_simple",
+    98.3,
+    364
+   ],
+   "psimple-1691": [
+    "math_p_simple",
+    97.6,
+    4253
+   ],
+   "psimple-1693": [
+    "math_p_simple",
+    97.1,
+    4901
+   ],
+   "psimple-1694": [
+    "math_p_simple",
+    98.8,
+    3262
+   ],
+   "psimple-1695": [
+    "math_p_simple",
+    98.9,
+    7474
+   ],
+   "psimple-1697": [
+    "math_p_simple",
+    98.1,
+    1886
+   ],
+   "psimple-1698": [
+    "math_p_simple",
+    99.1,
+    4920
+   ],
+   "psimple-1699": [
+    "math_p_simple",
+    98.4,
+    830
+   ],
+   "psimple-1702": [
+    "math_p_simple",
+    98.4,
+    4472
+   ],
+   "psimple-1703": [
+    "math_p_simple",
+    96.7,
+    7018
+   ],
+   "psimple-1706": [
+    "math_p_simple",
+    98.7,
+    8510
+   ],
+   "psimple-1707": [
+    "math_p_simple",
+    99.5,
+    2746
+   ],
+   "psimple-1711": [
+    "math_p_simple",
+    92.1,
+    3109
+   ],
+   "psimple-1712": [
+    "math_p_simple",
+    97.7,
+    1335
+   ],
+   "psimple-1718": [
+    "math_p_simple",
+    94.8,
+    5153
+   ],
+   "psimple-1722": [
+    "math_p_simple",
+    98.9,
+    8498
+   ],
+   "psimple-1724": [
+    "math_p_simple",
+    98.3,
+    2400
+   ],
+   "psimple-1727": [
+    "math_p_simple",
+    99.3,
+    6188
+   ],
+   "psimple-1738": [
+    "math_p_simple",
+    98.2,
+    584
+   ],
+   "psimple-1748": [
+    "math_p_simple",
+    96.8,
+    1904
+   ],
+   "psimple-1939": [
+    "math_p_simple",
+    98.9,
+    5517
+   ],
+   "psimple-1940": [
+    "math_p_simple",
+    98.8,
+    7877
+   ],
+   "psimple-1942": [
+    "math_p_simple",
+    98.7,
+    8083
+   ],
+   "psimple-1958": [
+    "math_p_simple",
+    99.2,
+    4057
+   ],
+   "psimple-1961": [
+    "math_p_simple",
+    95.4,
+    6800
+   ],
+   "psimple-1964": [
+    "math_p_simple",
+    99.2,
+    7731
+   ],
+   "psimple-1977": [
+    "math_p_simple",
+    99.0,
+    852
+   ],
+   "psimple-1982": [
+    "math_p_simple",
+    99.1,
+    2106
+   ],
+   "psimple-1992": [
+    "math_p_simple",
+    98.7,
+    1978
+   ],
+   "psimple-1997": [
+    "math_p_simple",
+    99.9,
+    4321
+   ],
+   "psimple-2007": [
+    "math_p_simple",
+    99.7,
+    8015
+   ],
+   "psimple-2017": [
+    "math_p_simple",
+    99.6,
+    831
+   ],
+   "psimple-2032": [
+    "math_p_simple",
+    99.5,
+    4464
+   ],
+   "psimple-2038": [
+    "math_p_simple",
+    98.8,
+    7865
+   ],
+   "psimple-2041": [
+    "math_p_simple",
+    93.7,
+    4141
+   ],
+   "psimple-2061": [
+    "math_p_simple",
+    99.3,
+    7247
+   ],
+   "psimple-2072": [
+    "math_p_simple",
+    99.0,
+    3978
+   ],
+   "psimple-2073": [
+    "math_p_simple",
+    99.7,
+    510
+   ],
+   "psimple-2080": [
+    "math_p_simple",
+    98.3,
+    8246
+   ],
+   "psimple-2099": [
+    "math_p_simple",
+    91.4,
+    6541
+   ],
+   "psimple-2100": [
+    "math_p_simple",
+    99.6,
+    5859
+   ],
+   "psimple-2110": [
+    "math_p_simple",
+    97.6,
+    7960
+   ],
+   "psimple-2120": [
+    "math_p_simple",
+    99.0,
+    5097
+   ],
+   "psimple-2170": [
+    "math_p_simple",
+    95.6,
+    777
+   ],
+   "psimple-2172": [
+    "math_p_simple",
+    99.5,
+    4895
+   ],
+   "psimple-2174": [
+    "math_p_simple",
+    99.8,
+    3299
+   ],
+   "psimple-2175": [
+    "math_p_simple",
+    98.0,
+    6041
+   ],
+   "psimple-2176": [
+    "math_p_simple",
+    98.4,
+    8098
+   ],
+   "psimple-2178": [
+    "math_p_simple",
+    99.2,
+    2392
+   ],
+   "psimple-2180": [
+    "math_p_simple",
+    99.0,
+    546
+   ],
+   "psimple-2181": [
+    "math_p_simple",
+    96.2,
+    4097
+   ],
+   "psimple-2182": [
+    "math_p_simple",
+    98.2,
+    7676
+   ],
+   "psimple-2184": [
+    "math_p_simple",
+    90.4,
+    4538
+   ],
+   "psimple-2185": [
+    "math_p_simple",
+    99.0,
+    1294
+   ],
+   "psimple-2186": [
+    "math_p_simple",
+    98.9,
+    49
+   ],
+   "psimple-2187": [
+    "math_p_simple",
+    97.7,
+    7454
+   ],
+   "psimple-2188": [
+    "math_p_simple",
+    99.3,
+    8243
+   ],
+   "psimple-2190": [
+    "math_p_simple",
+    99.0,
+    7577
+   ],
+   "psimple-2191": [
+    "math_p_simple",
+    99.9,
+    1914
+   ],
+   "psimple-2194": [
+    "math_p_simple",
+    98.6,
+    5307
+   ],
+   "psimple-2195": [
+    "math_p_simple",
+    95.4,
+    489
+   ],
+   "psimple-2196": [
+    "math_p_simple",
+    98.4,
+    5235
+   ],
+   "psimple-2197": [
+    "math_p_simple",
+    98.8,
+    7786
+   ],
+   "psimple-2412": [
+    "math_p_simple",
+    99.6,
+    4008
+   ],
+   "psimple-2413": [
+    "math_p_simple",
+    99.1,
+    6276
+   ],
+   "psimple-2414": [
+    "math_p_simple",
+    99.0,
+    8258
+   ],
+   "psimple-2415": [
+    "math_p_simple",
+    99.6,
+    974
+   ],
+   "psimple-2417": [
+    "math_p_simple",
+    98.3,
+    1453
+   ],
+   "psimple-2422": [
+    "math_p_simple",
+    98.0,
+    1823
+   ],
+   "psimple-2424": [
+    "math_p_simple",
+    99.6,
+    4756
+   ],
+   "psimple-2425": [
+    "math_p_simple",
+    96.9,
+    3178
+   ],
+   "psimple-2427": [
+    "math_p_simple",
+    99.1,
+    2314
+   ],
+   "psimple-2428": [
+    "math_p_simple",
+    92.5,
+    2158
+   ],
+   "psimple-2429": [
+    "math_p_simple",
+    99.6,
+    1741
+   ],
+   "psimple-2430": [
+    "math_p_simple",
+    99.5,
+    1867
+   ],
+   "psimple-2432": [
+    "math_p_simple",
+    99.8,
+    6683
+   ],
+   "psimple-2433": [
+    "math_p_simple",
+    93.9,
+    7794
+   ],
+   "psimple-2434": [
+    "math_p_simple",
+    97.2,
+    4081
+   ],
+   "psimple-2436": [
+    "math_p_simple",
+    97.5,
+    8043
+   ],
+   "psimple-2437": [
+    "math_p_simple",
+    99.0,
+    6304
+   ],
+   "psimple-2438": [
+    "math_p_simple",
+    99.4,
+    7374
+   ],
+   "psimple-2439": [
+    "math_p_simple",
+    97.0,
+    102
+   ],
+   "psimple-2652": [
+    "math_p_simple",
+    98.0,
+    1768
+   ],
+   "psimple-2654": [
+    "math_p_simple",
+    96.6,
+    3061
+   ],
+   "psimple-2660": [
+    "math_p_simple",
+    98.1,
+    5763
+   ],
+   "psimple-2663": [
+    "math_p_simple",
+    98.9,
+    956
+   ],
+   "psimple-2664": [
+    "math_p_simple",
+    96.9,
+    1410
+   ],
+   "psimple-2665": [
+    "math_p_simple",
+    99.0,
+    771
+   ],
+   "psimple-2667": [
+    "math_p_simple",
+    99.7,
+    2785
+   ],
+   "psimple-2673": [
+    "math_p_simple",
+    99.4,
+    7901
+   ],
+   "psimple-2674": [
+    "math_p_simple",
+    97.9,
+    2262
+   ],
+   "psimple-2675": [
+    "math_p_simple",
+    98.6,
+    5390
+   ],
+   "psimple-2676": [
+    "math_p_simple",
+    93.2,
+    8045
+   ],
+   "psimple-2678": [
+    "math_p_simple",
+    97.5,
+    1998
+   ],
+   "psimple-2679": [
+    "math_p_simple",
+    99.6,
+    3706
+   ],
+   "psimple-2680": [
+    "math_p_simple",
+    97.6,
+    4096
+   ],
+   "psimple-2682": [
+    "math_p_simple",
+    96.1,
+    2050
+   ],
+   "psimple-2683": [
+    "math_p_simple",
+    99.3,
+    2868
+   ],
+   "psimple-2684": [
+    "math_p_simple",
+    98.8,
+    701
+   ],
+   "psimple-2685": [
+    "math_p_simple",
+    98.9,
+    1397
+   ],
+   "psimple-3134": [
+    "math_p_simple",
+    96.7,
+    1032
+   ],
+   "psimple-3136": [
+    "math_p_simple",
+    98.2,
+    8160
+   ],
+   "psimple-3137": [
+    "math_p_simple",
+    98.8,
+    1286
+   ],
+   "psimple-3140": [
+    "math_p_simple",
+    98.1,
+    5649
+   ],
+   "psimple-3142": [
+    "math_p_simple",
+    96.6,
+    2898
+   ],
+   "psimple-3145": [
+    "math_p_simple",
+    95.9,
+    7590
+   ],
+   "psimple-3146": [
+    "math_p_simple",
+    96.1,
+    5773
+   ],
+   "psimple-3148": [
+    "math_p_simple",
+    97.5,
+    5715
+   ],
+   "psimple-3149": [
+    "math_p_simple",
+    99.2,
+    7742
+   ],
+   "psimple-3152": [
+    "math_p_simple",
+    97.2,
+    4039
+   ],
+   "psimple-3155": [
+    "math_p_simple",
+    98.5,
+    2989
+   ],
+   "psimple-3157": [
+    "math_p_simple",
+    99.4,
+    6565
+   ],
+   "psimple-3158": [
+    "math_p_simple",
+    99.5,
+    5406
+   ],
+   "psimple-3165": [
+    "math_p_simple",
+    96.8,
+    1635
+   ],
+   "psimple-3173": [
+    "math_p_simple",
+    98.4,
+    6944
+   ],
+   "psimple-3175": [
+    "math_p_simple",
+    99.1,
+    1456
+   ],
+   "psimple-3178": [
+    "math_p_simple",
+    98.9,
+    3582
+   ],
+   "psimple-3188": [
+    "math_p_simple",
+    99.3,
+    7838
+   ],
+   "psimple-3194": [
+    "math_p_simple",
+    96.8,
+    1334
+   ],
+   "psimple-3198": [
+    "math_p_simple",
+    98.9,
+    2192
+   ],
+   "psimple-3199": [
+    "math_p_simple",
+    95.8,
+    4742
+   ],
+   "phard-1": [
+    "math_p_hard",
+    97.6,
+    7276
+   ],
+   "phard-2": [
+    "math_p_hard",
+    99.0,
+    5814
+   ],
+   "phard-3": [
+    "math_p_hard",
+    97.7,
+    6611
+   ],
+   "phard-5": [
+    "math_p_hard",
+    98.3,
+    4581
+   ],
+   "phard-8": [
+    "math_p_hard",
+    97.8,
+    4339
+   ],
+   "phard-9": [
+    "math_p_hard",
+    95.6,
+    3831
+   ],
+   "phard-10": [
+    "math_p_hard",
+    98.2,
+    433
+   ],
+   "phard-11": [
+    "math_p_hard",
+    97.5,
+    7947
+   ],
+   "phard-14": [
+    "math_p_hard",
+    93.6,
+    549
+   ],
+   "phard-15": [
+    "math_p_hard",
+    99.4,
+    7937
+   ],
+   "phard-16": [
+    "math_p_hard",
+    94.8,
+    5275
+   ],
+   "phard-17": [
+    "math_p_hard",
+    98.3,
+    2340
+   ],
+   "phard-18": [
+    "math_p_hard",
+    97.9,
+    1303
+   ],
+   "phard-22": [
+    "math_p_hard",
+    93.5,
+    4891
+   ],
+   "phard-25": [
+    "math_p_hard",
+    99.7,
+    5189
+   ],
+   "phard-242": [
+    "math_p_hard",
+    93.0,
+    5751
+   ],
+   "phard-243": [
+    "math_p_hard",
+    97.5,
+    2705
+   ],
+   "phard-245": [
+    "math_p_hard",
+    99.6,
+    5634
+   ],
+   "phard-250": [
+    "math_p_hard",
+    96.8,
+    2965
+   ],
+   "phard-254": [
+    "math_p_hard",
+    99.8,
+    1218
+   ],
+   "phard-283": [
+    "math_p_hard",
+    98.9,
+    2970
+   ],
+   "phard-289": [
+    "math_p_hard",
+    95.8,
+    1302
+   ],
+   "phard-304": [
+    "math_p_hard",
+    99.6,
+    1763
+   ],
+   "phard-325": [
+    "math_p_hard",
+    93.9,
+    3255
+   ],
+   "phard-485": [
+    "math_p_hard",
+    96.3,
+    1276
+   ],
+   "phard-491": [
+    "math_p_hard",
+    97.4,
+    6716
+   ],
+   "phard-497": [
+    "math_p_hard",
+    93.3,
+    782
+   ],
+   "phard-498": [
+    "math_p_hard",
+    96.1,
+    3360
+   ],
+   "phard-506": [
+    "math_p_hard",
+    98.6,
+    6885
+   ],
+   "phard-509": [
+    "math_p_hard",
+    95.9,
+    132
+   ],
+   "phard-513": [
+    "math_p_hard",
+    96.8,
+    5853
+   ],
+   "phard-528": [
+    "math_p_hard",
+    97.1,
+    7015
+   ],
+   "phard-552": [
+    "math_p_hard",
+    96.6,
+    3341
+   ],
+   "phard-555": [
+    "math_p_hard",
+    92.5,
+    5547
+   ],
+   "phard-569": [
+    "math_p_hard",
+    99.1,
+    4524
+   ],
+   "phard-575": [
+    "math_p_hard",
+    95.5,
+    494
+   ],
+   "phard-600": [
+    "math_p_hard",
+    97.9,
+    5570
+   ],
+   "phard-607": [
+    "math_p_hard",
+    99.5,
+    7036
+   ],
+   "phard-626": [
+    "math_p_hard",
+    91.0,
+    1876
+   ],
+   "phard-636": [
+    "math_p_hard",
+    95.8,
+    988
+   ],
+   "phard-640": [
+    "math_p_hard",
+    98.9,
+    3375
+   ],
+   "phard-725": [
+    "math_p_hard",
+    98.7,
+    224
+   ],
+   "phard-728": [
+    "math_p_hard",
+    96.0,
+    3907
+   ],
+   "phard-734": [
+    "math_p_hard",
+    90.4,
+    7366
+   ],
+   "phard-737": [
+    "math_p_hard",
+    90.3,
+    8256
+   ],
+   "phard-744": [
+    "math_p_hard",
+    98.3,
+    3892
+   ],
+   "phard-750": [
+    "math_p_hard",
+    94.0,
+    8513
+   ],
+   "phard-751": [
+    "math_p_hard",
+    92.4,
+    4235
+   ],
+   "phard-757": [
+    "math_p_hard",
+    97.5,
+    4054
+   ],
+   "phard-760": [
+    "math_p_hard",
+    93.5,
+    6784
+   ],
+   "phard-765": [
+    "math_p_hard",
+    92.8,
+    2686
+   ],
+   "phard-794": [
+    "math_p_hard",
+    90.3,
+    4968
+   ],
+   "phard-847": [
+    "math_p_hard",
+    94.3,
+    419
+   ],
+   "phard-965": [
+    "math_p_hard",
+    97.8,
+    8239
+   ],
+   "phard-966": [
+    "math_p_hard",
+    98.9,
+    7917
+   ],
+   "phard-968": [
+    "math_p_hard",
+    97.8,
+    3634
+   ],
+   "phard-969": [
+    "math_p_hard",
+    96.9,
+    5716
+   ],
+   "phard-971": [
+    "math_p_hard",
+    95.4,
+    2939
+   ],
+   "phard-974": [
+    "math_p_hard",
+    96.2,
+    679
+   ],
+   "phard-975": [
+    "math_p_hard",
+    97.7,
+    6628
+   ],
+   "phard-976": [
+    "math_p_hard",
+    98.1,
+    5492
+   ],
+   "phard-978": [
+    "math_p_hard",
+    98.5,
+    7104
+   ],
+   "phard-980": [
+    "math_p_hard",
+    92.9,
+    3081
+   ],
+   "phard-981": [
+    "math_p_hard",
+    99.0,
+    7388
+   ],
+   "phard-982": [
+    "math_p_hard",
+    98.7,
+    5465
+   ],
+   "phard-983": [
+    "math_p_hard",
+    97.2,
+    357
+   ],
+   "phard-987": [
+    "math_p_hard",
+    98.7,
+    5560
+   ],
+   "phard-990": [
+    "math_p_hard",
+    96.9,
+    175
+   ],
+   "phard-991": [
+    "math_p_hard",
+    97.6,
+    7330
+   ],
+   "phard-994": [
+    "math_p_hard",
+    97.7,
+    7685
+   ],
+   "phard-995": [
+    "math_p_hard",
+    97.7,
+    6773
+   ],
+   "phard-996": [
+    "math_p_hard",
+    98.0,
+    5536
+   ],
+   "phard-997": [
+    "math_p_hard",
+    98.3,
+    7400
+   ],
+   "phard-1005": [
+    "math_p_hard",
+    98.4,
+    2947
+   ],
+   "phard-1020": [
+    "math_p_hard",
+    94.1,
+    866
+   ],
+   "phard-1210": [
+    "math_p_hard",
+    94.0,
+    1402
+   ],
+   "phard-1211": [
+    "math_p_hard",
+    97.3,
+    5101
+   ],
+   "phard-1215": [
+    "math_p_hard",
+    91.4,
+    903
+   ],
+   "phard-1216": [
+    "math_p_hard",
+    93.7,
+    5587
+   ],
+   "phard-1219": [
+    "math_p_hard",
+    99.6,
+    8486
+   ],
+   "phard-1220": [
+    "math_p_hard",
+    93.1,
+    3810
+   ],
+   "phard-1221": [
+    "math_p_hard",
+    97.8,
+    3753
+   ],
+   "phard-1223": [
+    "math_p_hard",
+    96.1,
+    3445
+   ],
+   "phard-1226": [
+    "math_p_hard",
+    94.5,
+    7244
+   ],
+   "phard-1228": [
+    "math_p_hard",
+    98.5,
+    7695
+   ],
+   "phard-1230": [
+    "math_p_hard",
+    96.6,
+    698
+   ],
+   "phard-1689": [
+    "math_p_hard",
+    99.6,
+    364
+   ],
+   "phard-1691": [
+    "math_p_hard",
+    90.5,
+    4253
+   ],
+   "phard-1693": [
+    "math_p_hard",
+    94.7,
+    4901
+   ],
+   "phard-1694": [
+    "math_p_hard",
+    98.5,
+    3262
+   ],
+   "phard-1695": [
+    "math_p_hard",
+    98.7,
+    7474
+   ],
+   "phard-1698": [
+    "math_p_hard",
+    99.1,
+    4920
+   ],
+   "phard-1699": [
+    "math_p_hard",
+    94.5,
+    830
+   ],
+   "phard-1702": [
+    "math_p_hard",
+    94.9,
+    4472
+   ],
+   "phard-1703": [
+    "math_p_hard",
+    98.6,
+    7018
+   ],
+   "phard-1706": [
+    "math_p_hard",
+    97.2,
+    8510
+   ],
+   "phard-1707": [
+    "math_p_hard",
+    90.7,
+    2746
+   ],
+   "phard-1711": [
+    "math_p_hard",
+    95.5,
+    3109
+   ],
+   "phard-1718": [
+    "math_p_hard",
+    92.3,
+    5153
+   ],
+   "phard-1722": [
+    "math_p_hard",
+    93.9,
+    8498
+   ],
+   "phard-1738": [
+    "math_p_hard",
+    93.2,
+    584
+   ],
+   "phard-1939": [
+    "math_p_hard",
+    90.5,
+    5517
+   ],
+   "phard-1942": [
+    "math_p_hard",
+    93.5,
+    8083
+   ],
+   "phard-1958": [
+    "math_p_hard",
+    99.2,
+    4057
+   ],
+   "phard-1961": [
+    "math_p_hard",
+    99.6,
+    6800
+   ],
+   "phard-1964": [
+    "math_p_hard",
+    98.5,
+    7731
+   ],
+   "phard-1977": [
+    "math_p_hard",
+    99.0,
+    852
+   ],
+   "phard-1992": [
+    "math_p_hard",
+    98.7,
+    1978
+   ],
+   "phard-2007": [
+    "math_p_hard",
+    99.7,
+    8015
+   ],
+   "phard-2017": [
+    "math_p_hard",
+    99.6,
+    831
+   ],
+   "phard-2032": [
+    "math_p_hard",
+    98.2,
+    4464
+   ],
+   "phard-2038": [
+    "math_p_hard",
+    97.5,
+    7865
+   ],
+   "phard-2072": [
+    "math_p_hard",
+    96.8,
+    3978
+   ],
+   "phard-2080": [
+    "math_p_hard",
+    94.9,
+    8246
+   ],
+   "phard-2170": [
+    "math_p_hard",
+    95.1,
+    777
+   ],
+   "phard-2172": [
+    "math_p_hard",
+    98.7,
+    4895
+   ],
+   "phard-2173": [
+    "math_p_hard",
+    97.1,
+    6653
+   ],
+   "phard-2174": [
+    "math_p_hard",
+    96.6,
+    3299
+   ],
+   "phard-2175": [
+    "math_p_hard",
+    97.4,
+    6041
+   ],
+   "phard-2176": [
+    "math_p_hard",
+    95.8,
+    8098
+   ],
+   "phard-2178": [
+    "math_p_hard",
+    98.8,
+    2392
+   ],
+   "phard-2182": [
+    "math_p_hard",
+    95.0,
+    7676
+   ],
+   "phard-2184": [
+    "math_p_hard",
+    92.9,
+    4538
+   ],
+   "phard-2185": [
+    "math_p_hard",
+    97.5,
+    1294
+   ],
+   "phard-2191": [
+    "math_p_hard",
+    97.2,
+    1914
+   ],
+   "phard-2194": [
+    "math_p_hard",
+    99.8,
+    5307
+   ],
+   "phard-2195": [
+    "math_p_hard",
+    93.6,
+    489
+   ],
+   "phard-2412": [
+    "math_p_hard",
+    99.6,
+    4008
+   ],
+   "phard-2413": [
+    "math_p_hard",
+    97.2,
+    6276
+   ],
+   "phard-2414": [
+    "math_p_hard",
+    99.0,
+    8258
+   ],
+   "phard-2415": [
+    "math_p_hard",
+    98.5,
+    974
+   ],
+   "phard-2420": [
+    "math_p_hard",
+    94.9,
+    6140
+   ],
+   "phard-2422": [
+    "math_p_hard",
+    97.0,
+    1823
+   ],
+   "phard-2424": [
+    "math_p_hard",
+    97.9,
+    4756
+   ],
+   "phard-2425": [
+    "math_p_hard",
+    93.6,
+    3178
+   ],
+   "phard-2427": [
+    "math_p_hard",
+    94.2,
+    2314
+   ],
+   "phard-2429": [
+    "math_p_hard",
+    99.4,
+    1741
+   ],
+   "phard-2430": [
+    "math_p_hard",
+    98.4,
+    1867
+   ],
+   "phard-2431": [
+    "math_p_hard",
+    94.3,
+    1202
+   ],
+   "phard-2432": [
+    "math_p_hard",
+    91.5,
+    6683
+   ],
+   "phard-2433": [
+    "math_p_hard",
+    98.3,
+    7794
+   ],
+   "phard-2434": [
+    "math_p_hard",
+    95.4,
+    4081
+   ],
+   "phard-2436": [
+    "math_p_hard",
+    97.5,
+    8043
+   ],
+   "phard-2437": [
+    "math_p_hard",
+    95.5,
+    6304
+   ],
+   "phard-2438": [
+    "math_p_hard",
+    95.9,
+    7374
+   ],
+   "phard-2439": [
+    "math_p_hard",
+    90.1,
+    102
+   ],
+   "phard-2652": [
+    "math_p_hard",
+    92.5,
+    1768
+   ],
+   "phard-2654": [
+    "math_p_hard",
+    98.7,
+    3061
+   ],
+   "phard-2660": [
+    "math_p_hard",
+    97.2,
+    5763
+   ],
+   "phard-2663": [
+    "math_p_hard",
+    95.7,
+    956
+   ],
+   "phard-2667": [
+    "math_p_hard",
+    93.9,
+    2785
+   ],
+   "phard-2673": [
+    "math_p_hard",
+    91.4,
+    7901
+   ],
+   "phard-2674": [
+    "math_p_hard",
+    97.9,
+    2262
+   ],
+   "phard-2678": [
+    "math_p_hard",
+    96.9,
+    1998
+   ],
+   "phard-2679": [
+    "math_p_hard",
+    95.5,
+    3706
+   ],
+   "phard-2680": [
+    "math_p_hard",
+    95.2,
+    4096
+   ],
+   "phard-2682": [
+    "math_p_hard",
+    91.8,
+    2050
+   ],
+   "phard-2683": [
+    "math_p_hard",
+    93.4,
+    2868
+   ],
+   "phard-2684": [
+    "math_p_hard",
+    97.1,
+    701
+   ],
+   "phard-2685": [
+    "math_p_hard",
+    93.8,
+    1397
+   ],
+   "phard-3134": [
+    "math_p_hard",
+    97.3,
+    1032
+   ],
+   "phard-3136": [
+    "math_p_hard",
+    99.1,
+    8160
+   ],
+   "phard-3137": [
+    "math_p_hard",
+    94.7,
+    1286
+   ],
+   "phard-3140": [
+    "math_p_hard",
+    99.1,
+    5649
+   ],
+   "phard-3142": [
+    "math_p_hard",
+    98.5,
+    2898
+   ],
+   "phard-3145": [
+    "math_p_hard",
+    97.5,
+    7590
+   ],
+   "phard-3146": [
+    "math_p_hard",
+    98.4,
+    5773
+   ],
+   "phard-3149": [
+    "math_p_hard",
+    98.4,
+    7742
+   ],
+   "phard-3152": [
+    "math_p_hard",
+    96.7,
+    4039
+   ],
+   "phard-3155": [
+    "math_p_hard",
+    94.6,
+    2989
+   ],
+   "phard-3157": [
+    "math_p_hard",
+    94.0,
+    6565
+   ],
+   "phard-3158": [
+    "math_p_hard",
+    99.5,
+    5406
+   ],
+   "phard-3165": [
+    "math_p_hard",
+    90.1,
+    1635
+   ],
+   "phard-3173": [
+    "math_p_hard",
+    98.4,
+    6944
+   ],
+   "phard-3175": [
+    "math_p_hard",
+    99.1,
+    1456
+   ],
+   "phard-3178": [
+    "math_p_hard",
+    98.9,
+    3582
+   ],
+   "phard-3194": [
+    "math_p_hard",
+    96.0,
+    1334
+   ],
+   "phard-3198": [
+    "math_p_hard",
+    98.0,
+    2192
+   ],
+   "porig-1": [
+    "math_p_orig",
+    100.0,
+    7276
+   ],
+   "porig-2": [
+    "math_p_orig",
+    100.0,
+    5814
+   ],
+   "porig-3": [
+    "math_p_orig",
+    100.0,
+    6611
+   ],
+   "porig-5": [
+    "math_p_orig",
+    100.0,
+    4581
+   ],
+   "porig-6": [
+    "math_p_orig",
+    100.0,
+    6484
+   ],
+   "porig-8": [
+    "math_p_orig",
+    100.0,
+    4339
+   ],
+   "porig-9": [
+    "math_p_orig",
+    100.0,
+    3831
+   ],
+   "porig-10": [
+    "math_p_orig",
+    100.0,
+    433
+   ],
+   "porig-11": [
+    "math_p_orig",
+    100.0,
+    7947
+   ],
+   "porig-13": [
+    "math_p_orig",
+    100.0,
+    6459
+   ],
+   "porig-14": [
+    "math_p_orig",
+    100.0,
+    549
+   ],
+   "porig-15": [
+    "math_p_orig",
+    100.0,
+    7937
+   ],
+   "porig-16": [
+    "math_p_orig",
+    100.0,
+    5275
+   ],
+   "porig-17": [
+    "math_p_orig",
+    99.9,
+    2340
+   ],
+   "porig-18": [
+    "math_p_orig",
+    100.0,
+    1303
+   ],
+   "porig-19": [
+    "math_p_orig",
+    100.0,
+    4227
+   ],
+   "porig-20": [
+    "math_p_orig",
+    100.0,
+    6899
+   ],
+   "porig-22": [
+    "math_p_orig",
+    100.0,
+    4891
+   ],
+   "porig-25": [
+    "math_p_orig",
+    100.0,
+    5189
+   ],
+   "porig-242": [
+    "math_p_orig",
+    100.0,
+    5751
+   ],
+   "porig-243": [
+    "math_p_orig",
+    100.0,
+    2705
+   ],
+   "porig-245": [
+    "math_p_orig",
+    100.0,
+    5634
+   ],
+   "porig-246": [
+    "math_p_orig",
+    100.0,
+    7422
+   ],
+   "porig-249": [
+    "math_p_orig",
+    99.8,
+    2438
+   ],
+   "porig-250": [
+    "math_p_orig",
+    100.0,
+    2965
+   ],
+   "porig-254": [
+    "math_p_orig",
+    100.0,
+    1218
+   ],
+   "porig-256": [
+    "math_p_orig",
+    100.0,
+    5653
+   ],
+   "porig-259": [
+    "math_p_orig",
+    100.0,
+    5135
+   ],
+   "porig-262": [
+    "math_p_orig",
+    100.0,
+    3156
+   ],
+   "porig-267": [
+    "math_p_orig",
+    100.0,
+    6591
+   ],
+   "porig-270": [
+    "math_p_orig",
+    100.0,
+    5382
+   ],
+   "porig-271": [
+    "math_p_orig",
+    99.5,
+    3867
+   ],
+   "porig-282": [
+    "math_p_orig",
+    100.0,
+    1474
+   ],
+   "porig-283": [
+    "math_p_orig",
+    100.0,
+    2970
+   ],
+   "porig-289": [
+    "math_p_orig",
+    100.0,
+    1302
+   ],
+   "porig-293": [
+    "math_p_orig",
+    100.0,
+    1929
+   ],
+   "porig-304": [
+    "math_p_orig",
+    99.8,
+    1763
+   ],
+   "porig-325": [
+    "math_p_orig",
+    100.0,
+    3255
+   ],
+   "porig-340": [
+    "math_p_orig",
+    100.0,
+    2151
+   ],
+   "porig-341": [
+    "math_p_orig",
+    100.0,
+    2234
+   ],
+   "porig-366": [
+    "math_p_orig",
+    100.0,
+    6869
+   ],
+   "porig-485": [
+    "math_p_orig",
+    100.0,
+    1276
+   ],
+   "porig-491": [
+    "math_p_orig",
+    100.0,
+    6716
+   ],
+   "porig-497": [
+    "math_p_orig",
+    100.0,
+    782
+   ],
+   "porig-498": [
+    "math_p_orig",
+    100.0,
+    3360
+   ],
+   "porig-506": [
+    "math_p_orig",
+    100.0,
+    6885
+   ],
+   "porig-509": [
+    "math_p_orig",
+    100.0,
+    132
+   ],
+   "porig-513": [
+    "math_p_orig",
+    100.0,
+    5853
+   ],
+   "porig-528": [
+    "math_p_orig",
+    100.0,
+    7015
+   ],
+   "porig-552": [
+    "math_p_orig",
+    100.0,
+    3341
+   ],
+   "porig-555": [
+    "math_p_orig",
+    100.0,
+    5547
+   ],
+   "porig-567": [
+    "math_p_orig",
+    100.0,
+    2467
+   ],
+   "porig-569": [
+    "math_p_orig",
+    100.0,
+    4524
+   ],
+   "porig-575": [
+    "math_p_orig",
+    100.0,
+    494
+   ],
+   "porig-590": [
+    "math_p_orig",
+    100.0,
+    6258
+   ],
+   "porig-592": [
+    "math_p_orig",
+    100.0,
+    4419
+   ],
+   "porig-600": [
+    "math_p_orig",
+    100.0,
+    5570
+   ],
+   "porig-607": [
+    "math_p_orig",
+    100.0,
+    7036
+   ],
+   "porig-626": [
+    "math_p_orig",
+    100.0,
+    1876
+   ],
+   "porig-636": [
+    "math_p_orig",
+    100.0,
+    988
+   ],
+   "porig-640": [
+    "math_p_orig",
+    100.0,
+    3375
+   ],
+   "porig-725": [
+    "math_p_orig",
+    100.0,
+    224
+   ],
+   "porig-728": [
+    "math_p_orig",
+    100.0,
+    3907
+   ],
+   "porig-729": [
+    "math_p_orig",
+    100.0,
+    2335
+   ],
+   "porig-734": [
+    "math_p_orig",
+    100.0,
+    7366
+   ],
+   "porig-736": [
+    "math_p_orig",
+    100.0,
+    2465
+   ],
+   "porig-737": [
+    "math_p_orig",
+    100.0,
+    8256
+   ],
+   "porig-739": [
+    "math_p_orig",
+    100.0,
+    984
+   ],
+   "porig-741": [
+    "math_p_orig",
+    100.0,
+    1560
+   ],
+   "porig-743": [
+    "math_p_orig",
+    100.0,
+    2221
+   ],
+   "porig-744": [
+    "math_p_orig",
+    99.9,
+    3892
+   ],
+   "porig-746": [
+    "math_p_orig",
+    100.0,
+    5766
+   ],
+   "porig-748": [
+    "math_p_orig",
+    99.9,
+    7269
+   ],
+   "porig-749": [
+    "math_p_orig",
+    100.0,
+    7290
+   ],
+   "porig-750": [
+    "math_p_orig",
+    100.0,
+    8513
+   ],
+   "porig-751": [
+    "math_p_orig",
+    100.0,
+    4235
+   ],
+   "porig-757": [
+    "math_p_orig",
+    100.0,
+    4054
+   ],
+   "porig-759": [
+    "math_p_orig",
+    100.0,
+    5147
+   ],
+   "porig-760": [
+    "math_p_orig",
+    100.0,
+    6784
+   ],
+   "porig-763": [
+    "math_p_orig",
+    100.0,
+    2216
+   ],
+   "porig-765": [
+    "math_p_orig",
+    100.0,
+    2686
+   ],
+   "porig-794": [
+    "math_p_orig",
+    100.0,
+    4968
+   ],
+   "porig-847": [
+    "math_p_orig",
+    100.0,
+    419
+   ],
+   "porig-965": [
+    "math_p_orig",
+    100.0,
+    8239
+   ],
+   "porig-966": [
+    "math_p_orig",
+    100.0,
+    7917
+   ],
+   "porig-968": [
+    "math_p_orig",
+    100.0,
+    3634
+   ],
+   "porig-969": [
+    "math_p_orig",
+    100.0,
+    5716
+   ],
+   "porig-971": [
+    "math_p_orig",
+    100.0,
+    2939
+   ],
+   "porig-974": [
+    "math_p_orig",
+    100.0,
+    679
+   ],
+   "porig-975": [
+    "math_p_orig",
+    100.0,
+    6628
+   ],
+   "porig-976": [
+    "math_p_orig",
+    100.0,
+    5492
+   ],
+   "porig-978": [
+    "math_p_orig",
+    99.8,
+    7104
+   ],
+   "porig-980": [
+    "math_p_orig",
+    100.0,
+    3081
+   ],
+   "porig-981": [
+    "math_p_orig",
+    100.0,
+    7388
+   ],
+   "porig-982": [
+    "math_p_orig",
+    100.0,
+    5465
+   ],
+   "porig-983": [
+    "math_p_orig",
+    100.0,
+    357
+   ],
+   "porig-985": [
+    "math_p_orig",
+    100.0,
+    7754
+   ],
+   "porig-987": [
+    "math_p_orig",
+    100.0,
+    5560
+   ],
+   "porig-990": [
+    "math_p_orig",
+    100.0,
+    175
+   ],
+   "porig-991": [
+    "math_p_orig",
+    100.0,
+    7330
+   ],
+   "porig-994": [
+    "math_p_orig",
+    100.0,
+    7685
+   ],
+   "porig-995": [
+    "math_p_orig",
+    100.0,
+    6773
+   ],
+   "porig-996": [
+    "math_p_orig",
+    100.0,
+    5536
+   ],
+   "porig-997": [
+    "math_p_orig",
+    100.0,
+    7400
+   ],
+   "porig-1005": [
+    "math_p_orig",
+    100.0,
+    2947
+   ],
+   "porig-1020": [
+    "math_p_orig",
+    100.0,
+    866
+   ],
+   "porig-1206": [
+    "math_p_orig",
+    100.0,
+    3533
+   ],
+   "porig-1208": [
+    "math_p_orig",
+    100.0,
+    7799
+   ],
+   "porig-1209": [
+    "math_p_orig",
+    100.0,
+    4018
+   ],
+   "porig-1210": [
+    "math_p_orig",
+    100.0,
+    1402
+   ],
+   "porig-1211": [
+    "math_p_orig",
+    99.8,
+    5101
+   ],
+   "porig-1213": [
+    "math_p_orig",
+    100.0,
+    4346
+   ],
+   "porig-1214": [
+    "math_p_orig",
+    100.0,
+    2599
+   ],
+   "porig-1215": [
+    "math_p_orig",
+    100.0,
+    903
+   ],
+   "porig-1216": [
+    "math_p_orig",
+    100.0,
+    5587
+   ],
+   "porig-1217": [
+    "math_p_orig",
+    100.0,
+    7775
+   ],
+   "porig-1218": [
+    "math_p_orig",
+    100.0,
+    2714
+   ],
+   "porig-1219": [
+    "math_p_orig",
+    100.0,
+    8486
+   ],
+   "porig-1220": [
+    "math_p_orig",
+    100.0,
+    3810
+   ],
+   "porig-1221": [
+    "math_p_orig",
+    100.0,
+    3753
+   ],
+   "porig-1222": [
+    "math_p_orig",
+    100.0,
+    304
+   ],
+   "porig-1223": [
+    "math_p_orig",
+    100.0,
+    3445
+   ],
+   "porig-1224": [
+    "math_p_orig",
+    100.0,
+    3713
+   ],
+   "porig-1226": [
+    "math_p_orig",
+    99.7,
+    7244
+   ],
+   "porig-1227": [
+    "math_p_orig",
+    100.0,
+    2735
+   ],
+   "porig-1228": [
+    "math_p_orig",
+    100.0,
+    7695
+   ],
+   "porig-1229": [
+    "math_p_orig",
+    100.0,
+    7139
+   ],
+   "porig-1230": [
+    "math_p_orig",
+    100.0,
+    698
+   ],
+   "porig-1688": [
+    "math_p_orig",
+    100.0,
+    7213
+   ],
+   "porig-1689": [
+    "math_p_orig",
+    100.0,
+    364
+   ],
+   "porig-1691": [
+    "math_p_orig",
+    100.0,
+    4253
+   ],
+   "porig-1693": [
+    "math_p_orig",
+    100.0,
+    4901
+   ],
+   "porig-1694": [
+    "math_p_orig",
+    100.0,
+    3262
+   ],
+   "porig-1695": [
+    "math_p_orig",
+    100.0,
+    7474
+   ],
+   "porig-1697": [
+    "math_p_orig",
+    100.0,
+    1886
+   ],
+   "porig-1698": [
+    "math_p_orig",
+    100.0,
+    4920
+   ],
+   "porig-1699": [
+    "math_p_orig",
+    100.0,
+    830
+   ],
+   "porig-1702": [
+    "math_p_orig",
+    100.0,
+    4472
+   ],
+   "porig-1703": [
+    "math_p_orig",
+    100.0,
+    7018
+   ],
+   "porig-1706": [
+    "math_p_orig",
+    99.8,
+    8510
+   ],
+   "porig-1707": [
+    "math_p_orig",
+    100.0,
+    2746
+   ],
+   "porig-1711": [
+    "math_p_orig",
+    100.0,
+    3109
+   ],
+   "porig-1712": [
+    "math_p_orig",
+    100.0,
+    1335
+   ],
+   "porig-1718": [
+    "math_p_orig",
+    100.0,
+    5153
+   ],
+   "porig-1722": [
+    "math_p_orig",
+    100.0,
+    8498
+   ],
+   "porig-1724": [
+    "math_p_orig",
+    100.0,
+    2400
+   ],
+   "porig-1727": [
+    "math_p_orig",
+    100.0,
+    6188
+   ],
+   "porig-1738": [
+    "math_p_orig",
+    100.0,
+    584
+   ],
+   "porig-1748": [
+    "math_p_orig",
+    100.0,
+    1904
+   ],
+   "porig-1939": [
+    "math_p_orig",
+    100.0,
+    5517
+   ],
+   "porig-1940": [
+    "math_p_orig",
+    100.0,
+    7877
+   ],
+   "porig-1942": [
+    "math_p_orig",
+    100.0,
+    8083
+   ],
+   "porig-1958": [
+    "math_p_orig",
+    100.0,
+    4057
+   ],
+   "porig-1961": [
+    "math_p_orig",
+    100.0,
+    6800
+   ],
+   "porig-1964": [
+    "math_p_orig",
+    99.7,
+    7731
+   ],
+   "porig-1977": [
+    "math_p_orig",
+    100.0,
+    852
+   ],
+   "porig-1982": [
+    "math_p_orig",
+    100.0,
+    2106
+   ],
+   "porig-1992": [
+    "math_p_orig",
+    100.0,
+    1978
+   ],
+   "porig-1997": [
+    "math_p_orig",
+    99.9,
+    4321
+   ],
+   "porig-2007": [
+    "math_p_orig",
+    100.0,
+    8015
+   ],
+   "porig-2017": [
+    "math_p_orig",
+    100.0,
+    831
+   ],
+   "porig-2032": [
+    "math_p_orig",
+    100.0,
+    4464
+   ],
+   "porig-2038": [
+    "math_p_orig",
+    100.0,
+    7865
+   ],
+   "porig-2041": [
+    "math_p_orig",
+    100.0,
+    4141
+   ],
+   "porig-2061": [
+    "math_p_orig",
+    100.0,
+    7247
+   ],
+   "porig-2072": [
+    "math_p_orig",
+    100.0,
+    3978
+   ],
+   "porig-2073": [
+    "math_p_orig",
+    100.0,
+    510
+   ],
+   "porig-2080": [
+    "math_p_orig",
+    100.0,
+    8246
+   ],
+   "porig-2099": [
+    "math_p_orig",
+    100.0,
+    6541
+   ],
+   "porig-2100": [
+    "math_p_orig",
+    100.0,
+    5859
+   ],
+   "porig-2110": [
+    "math_p_orig",
+    100.0,
+    7960
+   ],
+   "porig-2120": [
+    "math_p_orig",
+    100.0,
+    6839
+   ],
+   "porig-2170": [
+    "math_p_orig",
+    99.4,
+    777
+   ],
+   "porig-2172": [
+    "math_p_orig",
+    100.0,
+    4895
+   ],
+   "porig-2173": [
+    "math_p_orig",
+    100.0,
+    6653
+   ],
+   "porig-2174": [
+    "math_p_orig",
+    100.0,
+    3299
+   ],
+   "porig-2175": [
+    "math_p_orig",
+    100.0,
+    6041
+   ],
+   "porig-2176": [
+    "math_p_orig",
+    100.0,
+    8098
+   ],
+   "porig-2178": [
+    "math_p_orig",
+    99.8,
+    2392
+   ],
+   "porig-2180": [
+    "math_p_orig",
+    100.0,
+    546
+   ],
+   "porig-2181": [
+    "math_p_orig",
+    96.7,
+    4097
+   ],
+   "porig-2182": [
+    "math_p_orig",
+    100.0,
+    7676
+   ],
+   "porig-2184": [
+    "math_p_orig",
+    100.0,
+    4538
+   ],
+   "porig-2185": [
+    "math_p_orig",
+    100.0,
+    1294
+   ],
+   "porig-2186": [
+    "math_p_orig",
+    100.0,
+    49
+   ],
+   "porig-2187": [
+    "math_p_orig",
+    100.0,
+    7454
+   ],
+   "porig-2188": [
+    "math_p_orig",
+    100.0,
+    8243
+   ],
+   "porig-2190": [
+    "math_p_orig",
+    100.0,
+    7577
+   ],
+   "porig-2191": [
+    "math_p_orig",
+    100.0,
+    1914
+   ],
+   "porig-2194": [
+    "math_p_orig",
+    100.0,
+    5307
+   ],
+   "porig-2195": [
+    "math_p_orig",
+    100.0,
+    489
+   ],
+   "porig-2196": [
+    "math_p_orig",
+    100.0,
+    5235
+   ],
+   "porig-2197": [
+    "math_p_orig",
+    100.0,
+    7786
+   ],
+   "porig-2412": [
+    "math_p_orig",
+    100.0,
+    4008
+   ],
+   "porig-2413": [
+    "math_p_orig",
+    99.8,
+    6276
+   ],
+   "porig-2414": [
+    "math_p_orig",
+    100.0,
+    8258
+   ],
+   "porig-2415": [
+    "math_p_orig",
+    100.0,
+    974
+   ],
+   "porig-2417": [
+    "math_p_orig",
+    100.0,
+    1453
+   ],
+   "porig-2420": [
+    "math_p_orig",
+    100.0,
+    6140
+   ],
+   "porig-2422": [
+    "math_p_orig",
+    100.0,
+    1823
+   ],
+   "porig-2424": [
+    "math_p_orig",
+    100.0,
+    4756
+   ],
+   "porig-2425": [
+    "math_p_orig",
+    100.0,
+    3178
+   ],
+   "porig-2427": [
+    "math_p_orig",
+    100.0,
+    2314
+   ],
+   "porig-2428": [
+    "math_p_orig",
+    100.0,
+    2158
+   ],
+   "porig-2429": [
+    "math_p_orig",
+    99.9,
+    1741
+   ],
+   "porig-2430": [
+    "math_p_orig",
+    99.8,
+    1867
+   ],
+   "porig-2431": [
+    "math_p_orig",
+    100.0,
+    1202
+   ],
+   "porig-2432": [
+    "math_p_orig",
+    100.0,
+    6683
+   ],
+   "porig-2433": [
+    "math_p_orig",
+    100.0,
+    7794
+   ],
+   "porig-2434": [
+    "math_p_orig",
+    100.0,
+    4081
+   ],
+   "porig-2436": [
+    "math_p_orig",
+    100.0,
+    8043
+   ],
+   "porig-2437": [
+    "math_p_orig",
+    99.9,
+    6304
+   ],
+   "porig-2438": [
+    "math_p_orig",
+    100.0,
+    7374
+   ],
+   "porig-2439": [
+    "math_p_orig",
+    100.0,
+    102
+   ],
+   "porig-2652": [
+    "math_p_orig",
+    100.0,
+    1768
+   ],
+   "porig-2654": [
+    "math_p_orig",
+    100.0,
+    3061
+   ],
+   "porig-2656": [
+    "math_p_orig",
+    100.0,
+    2922
+   ],
+   "porig-2657": [
+    "math_p_orig",
+    100.0,
+    7787
+   ],
+   "porig-2660": [
+    "math_p_orig",
+    100.0,
+    5763
+   ],
+   "porig-2661": [
+    "math_p_orig",
+    99.8,
+    1933
+   ],
+   "porig-2663": [
+    "math_p_orig",
+    100.0,
+    956
+   ],
+   "porig-2664": [
+    "math_p_orig",
+    100.0,
+    1410
+   ],
+   "porig-2665": [
+    "math_p_orig",
+    100.0,
+    771
+   ],
+   "porig-2667": [
+    "math_p_orig",
+    100.0,
+    2785
+   ],
+   "porig-2673": [
+    "math_p_orig",
+    100.0,
+    7901
+   ],
+   "porig-2674": [
+    "math_p_orig",
+    100.0,
+    2262
+   ],
+   "porig-2675": [
+    "math_p_orig",
+    100.0,
+    5390
+   ],
+   "porig-2676": [
+    "math_p_orig",
+    100.0,
+    8045
+   ],
+   "porig-2678": [
+    "math_p_orig",
+    100.0,
+    1998
+   ],
+   "porig-2679": [
+    "math_p_orig",
+    100.0,
+    3706
+   ],
+   "porig-2680": [
+    "math_p_orig",
+    100.0,
+    4096
+   ],
+   "porig-2682": [
+    "math_p_orig",
+    100.0,
+    2050
+   ],
+   "porig-2683": [
+    "math_p_orig",
+    100.0,
+    2868
+   ],
+   "porig-2684": [
+    "math_p_orig",
+    100.0,
+    701
+   ],
+   "porig-2685": [
+    "math_p_orig",
+    100.0,
+    1397
+   ],
+   "porig-3134": [
+    "math_p_orig",
+    100.0,
+    1032
+   ],
+   "porig-3136": [
+    "math_p_orig",
+    100.0,
+    8160
+   ],
+   "porig-3137": [
+    "math_p_orig",
+    99.7,
+    1286
+   ],
+   "porig-3140": [
+    "math_p_orig",
+    100.0,
+    5649
+   ],
+   "porig-3142": [
+    "math_p_orig",
+    100.0,
+    2898
+   ],
+   "porig-3145": [
+    "math_p_orig",
+    100.0,
+    7590
+   ],
+   "porig-3146": [
+    "math_p_orig",
+    100.0,
+    5773
+   ],
+   "porig-3148": [
+    "math_p_orig",
+    100.0,
+    5715
+   ],
+   "porig-3149": [
+    "math_p_orig",
+    100.0,
+    7742
+   ],
+   "porig-3152": [
+    "math_p_orig",
+    99.6,
+    4039
+   ],
+   "porig-3155": [
+    "math_p_orig",
+    100.0,
+    2989
+   ],
+   "porig-3157": [
+    "math_p_orig",
+    100.0,
+    6565
+   ],
+   "porig-3158": [
+    "math_p_orig",
+    100.0,
+    5406
+   ],
+   "porig-3165": [
+    "math_p_orig",
+    100.0,
+    1635
+   ],
+   "porig-3173": [
+    "math_p_orig",
+    100.0,
+    6944
+   ],
+   "porig-3175": [
+    "math_p_orig",
+    100.0,
+    1456
+   ],
+   "porig-3178": [
+    "math_p_orig",
+    100.0,
+    3582
+   ],
+   "porig-3188": [
+    "math_p_orig",
+    100.0,
+    7838
+   ],
+   "porig-3194": [
+    "math_p_orig",
+    100.0,
+    1334
+   ],
+   "porig-3198": [
+    "math_p_orig",
+    100.0,
+    2192
+   ],
+   "porig-3199": [
+    "math_p_orig",
+    100.0,
+    4742
+   ]
+  },
+  "drop_rows": [
+   49,
+   102,
+   132,
+   175,
+   224,
+   304,
+   357,
+   364,
+   419,
+   433,
+   489,
+   494,
+   510,
+   546,
+   549,
+   584,
+   679,
+   698,
+   701,
+   771,
+   777,
+   782,
+   830,
+   831,
+   852,
+   866,
+   903,
+   956,
+   974,
+   984,
+   988,
+   1032,
+   1202,
+   1218,
+   1276,
+   1286,
+   1294,
+   1302,
+   1303,
+   1334,
+   1335,
+   1397,
+   1402,
+   1410,
+   1453,
+   1456,
+   1474,
+   1560,
+   1635,
+   1741,
+   1763,
+   1768,
+   1823,
+   1867,
+   1876,
+   1886,
+   1904,
+   1914,
+   1929,
+   1933,
+   1978,
+   1998,
+   2050,
+   2106,
+   2151,
+   2158,
+   2192,
+   2216,
+   2221,
+   2234,
+   2262,
+   2314,
+   2335,
+   2340,
+   2392,
+   2400,
+   2438,
+   2465,
+   2467,
+   2599,
+   2686,
+   2705,
+   2714,
+   2735,
+   2746,
+   2785,
+   2868,
+   2898,
+   2922,
+   2939,
+   2947,
+   2965,
+   2970,
+   2989,
+   3061,
+   3081,
+   3109,
+   3156,
+   3178,
+   3255,
+   3262,
+   3299,
+   3341,
+   3360,
+   3375,
+   3445,
+   3533,
+   3582,
+   3634,
+   3706,
+   3713,
+   3753,
+   3810,
+   3831,
+   3867,
+   3892,
+   3907,
+   3978,
+   4008,
+   4018,
+   4039,
+   4054,
+   4057,
+   4081,
+   4096,
+   4097,
+   4141,
+   4227,
+   4235,
+   4253,
+   4321,
+   4339,
+   4346,
+   4419,
+   4464,
+   4472,
+   4524,
+   4538,
+   4581,
+   4742,
+   4756,
+   4891,
+   4895,
+   4901,
+   4920,
+   4968,
+   5097,
+   5101,
+   5135,
+   5147,
+   5153,
+   5189,
+   5235,
+   5275,
+   5307,
+   5382,
+   5390,
+   5406,
+   5465,
+   5492,
+   5517,
+   5536,
+   5547,
+   5560,
+   5570,
+   5587,
+   5634,
+   5649,
+   5653,
+   5715,
+   5716,
+   5751,
+   5763,
+   5766,
+   5773,
+   5814,
+   5853,
+   5859,
+   6041,
+   6140,
+   6188,
+   6258,
+   6276,
+   6304,
+   6459,
+   6484,
+   6541,
+   6565,
+   6591,
+   6611,
+   6628,
+   6653,
+   6683,
+   6716,
+   6773,
+   6784,
+   6800,
+   6839,
+   6869,
+   6885,
+   6899,
+   6944,
+   7015,
+   7018,
+   7036,
+   7104,
+   7139,
+   7213,
+   7244,
+   7247,
+   7269,
+   7276,
+   7290,
+   7330,
+   7366,
+   7374,
+   7388,
+   7400,
+   7422,
+   7454,
+   7474,
+   7577,
+   7590,
+   7676,
+   7685,
+   7695,
+   7731,
+   7742,
+   7754,
+   7775,
+   7786,
+   7787,
+   7794,
+   7799,
+   7838,
+   7865,
+   7877,
+   7901,
+   7917,
+   7937,
+   7947,
+   7960,
+   8015,
+   8043,
+   8045,
+   8083,
+   8098,
+   8160,
+   8239,
+   8243,
+   8246,
+   8256,
+   8258,
+   8486,
+   8498,
+   8510,
+   8513
+  ]
+ },
+ "simplelr_qwen_level3to5": {
+  "n_train": 8523,
+  "hits": {
+   "psimple-1": [
+    "math_p_simple",
+    99.9,
+    7276
+   ],
+   "psimple-2": [
+    "math_p_simple",
+    99.4,
+    5814
+   ],
+   "psimple-3": [
+    "math_p_simple",
+    99.3,
+    6611
+   ],
+   "psimple-5": [
+    "math_p_simple",
+    97.9,
+    4581
+   ],
+   "psimple-6": [
+    "math_p_simple",
+    97.9,
+    6484
+   ],
+   "psimple-8": [
+    "math_p_simple",
+    98.9,
+    4339
+   ],
+   "psimple-9": [
+    "math_p_simple",
+    99.3,
+    3831
+   ],
+   "psimple-10": [
+    "math_p_simple",
+    99.1,
+    433
+   ],
+   "psimple-11": [
+    "math_p_simple",
+    97.2,
+    7947
+   ],
+   "psimple-13": [
+    "math_p_simple",
+    99.6,
+    6459
+   ],
+   "psimple-14": [
+    "math_p_simple",
+    99.5,
+    549
+   ],
+   "psimple-15": [
+    "math_p_simple",
+    98.9,
+    7937
+   ],
+   "psimple-16": [
+    "math_p_simple",
+    99.1,
+    5275
+   ],
+   "psimple-17": [
+    "math_p_simple",
+    97.3,
+    2340
+   ],
+   "psimple-18": [
+    "math_p_simple",
+    98.4,
+    1303
+   ],
+   "psimple-19": [
+    "math_p_simple",
+    94.6,
+    4227
+   ],
+   "psimple-20": [
+    "math_p_simple",
+    98.0,
+    6899
+   ],
+   "psimple-22": [
+    "math_p_simple",
+    96.9,
+    4891
+   ],
+   "psimple-25": [
+    "math_p_simple",
+    94.9,
+    5189
+   ],
+   "psimple-242": [
+    "math_p_simple",
+    99.4,
+    5751
+   ],
+   "psimple-243": [
+    "math_p_simple",
+    98.9,
+    2705
+   ],
+   "psimple-245": [
+    "math_p_simple",
+    95.8,
+    5634
+   ],
+   "psimple-246": [
+    "math_p_simple",
+    98.5,
+    7422
+   ],
+   "psimple-249": [
+    "math_p_simple",
+    99.7,
+    2438
+   ],
+   "psimple-250": [
+    "math_p_simple",
+    98.4,
+    2965
+   ],
+   "psimple-254": [
+    "math_p_simple",
+    99.5,
+    1218
+   ],
+   "psimple-256": [
+    "math_p_simple",
+    97.8,
+    5653
+   ],
+   "psimple-259": [
+    "math_p_simple",
+    98.9,
+    5135
+   ],
+   "psimple-262": [
+    "math_p_simple",
+    98.7,
+    3156
+   ],
+   "psimple-267": [
+    "math_p_simple",
+    99.3,
+    6591
+   ],
+   "psimple-270": [
+    "math_p_simple",
+    98.8,
+    5382
+   ],
+   "psimple-271": [
+    "math_p_simple",
+    99.1,
+    3867
+   ],
+   "psimple-282": [
+    "math_p_simple",
+    95.9,
+    1474
+   ],
+   "psimple-283": [
+    "math_p_simple",
+    99.2,
+    2970
+   ],
+   "psimple-289": [
+    "math_p_simple",
+    98.9,
+    1302
+   ],
+   "psimple-293": [
+    "math_p_simple",
+    98.1,
+    1929
+   ],
+   "psimple-304": [
+    "math_p_simple",
+    99.4,
+    1763
+   ],
+   "psimple-325": [
+    "math_p_simple",
+    98.3,
+    3255
+   ],
+   "psimple-340": [
+    "math_p_simple",
+    97.7,
+    2151
+   ],
+   "psimple-341": [
+    "math_p_simple",
+    99.5,
+    2234
+   ],
+   "psimple-366": [
+    "math_p_simple",
+    99.1,
+    6869
+   ],
+   "psimple-485": [
+    "math_p_simple",
+    99.3,
+    1276
+   ],
+   "psimple-491": [
+    "math_p_simple",
+    97.1,
+    6716
+   ],
+   "psimple-497": [
+    "math_p_simple",
+    98.8,
+    782
+   ],
+   "psimple-498": [
+    "math_p_simple",
+    94.9,
+    3360
+   ],
+   "psimple-506": [
+    "math_p_simple",
+    99.3,
+    6885
+   ],
+   "psimple-509": [
+    "math_p_simple",
+    98.0,
+    132
+   ],
+   "psimple-513": [
+    "math_p_simple",
+    99.6,
+    5853
+   ],
+   "psimple-528": [
+    "math_p_simple",
+    98.7,
+    7015
+   ],
+   "psimple-552": [
+    "math_p_simple",
+    96.8,
+    3341
+   ],
+   "psimple-555": [
+    "math_p_simple",
+    92.5,
+    5547
+   ],
+   "psimple-569": [
+    "math_p_simple",
+    99.1,
+    4524
+   ],
+   "psimple-575": [
+    "math_p_simple",
+    99.0,
+    494
+   ],
+   "psimple-600": [
+    "math_p_simple",
+    98.8,
+    5570
+   ],
+   "psimple-607": [
+    "math_p_simple",
+    99.5,
+    7036
+   ],
+   "psimple-626": [
+    "math_p_simple",
+    98.6,
+    1876
+   ],
+   "psimple-636": [
+    "math_p_simple",
+    99.3,
+    988
+   ],
+   "psimple-640": [
+    "math_p_simple",
+    98.9,
+    3375
+   ],
+   "psimple-725": [
+    "math_p_simple",
+    99.3,
+    224
+   ],
+   "psimple-728": [
+    "math_p_simple",
+    99.0,
+    3907
+   ],
+   "psimple-729": [
+    "math_p_simple",
+    99.5,
+    2335
+   ],
+   "psimple-734": [
+    "math_p_simple",
+    99.4,
+    7366
+   ],
+   "psimple-736": [
+    "math_p_simple",
+    98.7,
+    2465
+   ],
+   "psimple-737": [
+    "math_p_simple",
+    99.7,
+    8256
+   ],
+   "psimple-739": [
+    "math_p_simple",
+    99.7,
+    984
+   ],
+   "psimple-741": [
+    "math_p_simple",
+    98.3,
+    1560
+   ],
+   "psimple-743": [
+    "math_p_simple",
+    93.3,
+    2221
+   ],
+   "psimple-744": [
+    "math_p_simple",
+    98.8,
+    3892
+   ],
+   "psimple-746": [
+    "math_p_simple",
+    96.5,
+    5766
+   ],
+   "psimple-748": [
+    "math_p_simple",
+    98.9,
+    7269
+   ],
+   "psimple-749": [
+    "math_p_simple",
+    98.9,
+    7290
+   ],
+   "psimple-750": [
+    "math_p_simple",
+    99.0,
+    8513
+   ],
+   "psimple-751": [
+    "math_p_simple",
+    99.1,
+    4235
+   ],
+   "psimple-757": [
+    "math_p_simple",
+    98.7,
+    4054
+   ],
+   "psimple-759": [
+    "math_p_simple",
+    98.5,
+    5147
+   ],
+   "psimple-760": [
+    "math_p_simple",
+    98.6,
+    6784
+   ],
+   "psimple-763": [
+    "math_p_simple",
+    99.8,
+    2216
+   ],
+   "psimple-765": [
+    "math_p_simple",
+    96.1,
+    2686
+   ],
+   "psimple-794": [
+    "math_p_simple",
+    99.0,
+    4968
+   ],
+   "psimple-847": [
+    "math_p_simple",
+    97.0,
+    419
+   ],
+   "psimple-966": [
+    "math_p_simple",
+    98.8,
+    7917
+   ],
+   "psimple-968": [
+    "math_p_simple",
+    99.2,
+    3634
+   ],
+   "psimple-969": [
+    "math_p_simple",
+    98.5,
+    5716
+   ],
+   "psimple-971": [
+    "math_p_simple",
+    97.3,
+    2939
+   ],
+   "psimple-974": [
+    "math_p_simple",
+    96.6,
+    679
+   ],
+   "psimple-975": [
+    "math_p_simple",
+    99.8,
+    6628
+   ],
+   "psimple-976": [
+    "math_p_simple",
+    99.3,
+    5492
+   ],
+   "psimple-978": [
+    "math_p_simple",
+    99.4,
+    7104
+   ],
+   "psimple-980": [
+    "math_p_simple",
+    99.4,
+    3081
+   ],
+   "psimple-981": [
+    "math_p_simple",
+    99.4,
+    7388
+   ],
+   "psimple-982": [
+    "math_p_simple",
+    99.3,
+    5465
+   ],
+   "psimple-983": [
+    "math_p_simple",
+    98.3,
+    357
+   ],
+   "psimple-985": [
+    "math_p_simple",
+    98.3,
+    7754
+   ],
+   "psimple-987": [
+    "math_p_simple",
+    99.2,
+    5560
+   ],
+   "psimple-990": [
+    "math_p_simple",
+    97.0,
+    175
+   ],
+   "psimple-991": [
+    "math_p_simple",
+    99.2,
+    7330
+   ],
+   "psimple-994": [
+    "math_p_simple",
+    97.3,
+    7685
+   ],
+   "psimple-995": [
+    "math_p_simple",
+    96.4,
+    6773
+   ],
+   "psimple-996": [
+    "math_p_simple",
+    98.1,
+    5536
+   ],
+   "psimple-997": [
+    "math_p_simple",
+    96.6,
+    7400
+   ],
+   "psimple-1005": [
+    "math_p_simple",
+    98.9,
+    2947
+   ],
+   "psimple-1020": [
+    "math_p_simple",
+    97.8,
+    866
+   ],
+   "psimple-1206": [
+    "math_p_simple",
+    93.9,
+    3533
+   ],
+   "psimple-1210": [
+    "math_p_simple",
+    98.4,
+    1402
+   ],
+   "psimple-1211": [
+    "math_p_simple",
+    98.5,
+    5101
+   ],
+   "psimple-1213": [
+    "math_p_simple",
+    97.3,
+    4346
+   ],
+   "psimple-1214": [
+    "math_p_simple",
+    98.3,
+    2599
+   ],
+   "psimple-1215": [
+    "math_p_simple",
+    96.9,
+    903
+   ],
+   "psimple-1216": [
+    "math_p_simple",
+    96.5,
+    5587
+   ],
+   "psimple-1219": [
+    "math_p_simple",
+    99.7,
+    8486
+   ],
+   "psimple-1220": [
+    "math_p_simple",
+    98.4,
+    3810
+   ],
+   "psimple-1221": [
+    "math_p_simple",
+    99.0,
+    3753
+   ],
+   "psimple-1222": [
+    "math_p_simple",
+    97.8,
+    304
+   ],
+   "psimple-1223": [
+    "math_p_simple",
+    98.3,
+    3445
+   ],
+   "psimple-1224": [
+    "math_p_simple",
+    96.8,
+    3713
+   ],
+   "psimple-1226": [
+    "math_p_simple",
+    97.2,
+    7244
+   ],
+   "psimple-1227": [
+    "math_p_simple",
+    97.7,
+    2735
+   ],
+   "psimple-1228": [
+    "math_p_simple",
+    97.7,
+    7695
+   ],
+   "psimple-1229": [
+    "math_p_simple",
+    93.8,
+    7139
+   ],
+   "psimple-1230": [
+    "math_p_simple",
+    98.4,
+    698
+   ],
+   "psimple-1688": [
+    "math_p_simple",
+    95.5,
+    7213
+   ],
+   "psimple-1689": [
+    "math_p_simple",
+    98.3,
+    364
+   ],
+   "psimple-1691": [
+    "math_p_simple",
+    97.6,
+    4253
+   ],
+   "psimple-1693": [
+    "math_p_simple",
+    97.1,
+    4901
+   ],
+   "psimple-1694": [
+    "math_p_simple",
+    98.8,
+    3262
+   ],
+   "psimple-1695": [
+    "math_p_simple",
+    98.9,
+    7474
+   ],
+   "psimple-1697": [
+    "math_p_simple",
+    98.1,
+    1886
+   ],
+   "psimple-1698": [
+    "math_p_simple",
+    99.1,
+    4920
+   ],
+   "psimple-1699": [
+    "math_p_simple",
+    98.4,
+    830
+   ],
+   "psimple-1702": [
+    "math_p_simple",
+    98.4,
+    4472
+   ],
+   "psimple-1703": [
+    "math_p_simple",
+    96.7,
+    7018
+   ],
+   "psimple-1706": [
+    "math_p_simple",
+    98.7,
+    8510
+   ],
+   "psimple-1707": [
+    "math_p_simple",
+    99.5,
+    2746
+   ],
+   "psimple-1711": [
+    "math_p_simple",
+    92.1,
+    3109
+   ],
+   "psimple-1712": [
+    "math_p_simple",
+    97.7,
+    1335
+   ],
+   "psimple-1718": [
+    "math_p_simple",
+    94.8,
+    5153
+   ],
+   "psimple-1722": [
+    "math_p_simple",
+    98.9,
+    8498
+   ],
+   "psimple-1724": [
+    "math_p_simple",
+    98.3,
+    2400
+   ],
+   "psimple-1727": [
+    "math_p_simple",
+    99.3,
+    6188
+   ],
+   "psimple-1738": [
+    "math_p_simple",
+    98.2,
+    584
+   ],
+   "psimple-1748": [
+    "math_p_simple",
+    96.8,
+    1904
+   ],
+   "psimple-1939": [
+    "math_p_simple",
+    98.9,
+    5517
+   ],
+   "psimple-1940": [
+    "math_p_simple",
+    98.8,
+    7877
+   ],
+   "psimple-1942": [
+    "math_p_simple",
+    98.7,
+    8083
+   ],
+   "psimple-1958": [
+    "math_p_simple",
+    99.2,
+    4057
+   ],
+   "psimple-1961": [
+    "math_p_simple",
+    95.4,
+    6800
+   ],
+   "psimple-1964": [
+    "math_p_simple",
+    99.2,
+    7731
+   ],
+   "psimple-1977": [
+    "math_p_simple",
+    99.0,
+    852
+   ],
+   "psimple-1982": [
+    "math_p_simple",
+    99.1,
+    2106
+   ],
+   "psimple-1992": [
+    "math_p_simple",
+    98.7,
+    1978
+   ],
+   "psimple-1997": [
+    "math_p_simple",
+    99.9,
+    4321
+   ],
+   "psimple-2007": [
+    "math_p_simple",
+    99.7,
+    8015
+   ],
+   "psimple-2017": [
+    "math_p_simple",
+    99.6,
+    831
+   ],
+   "psimple-2032": [
+    "math_p_simple",
+    99.5,
+    4464
+   ],
+   "psimple-2038": [
+    "math_p_simple",
+    98.8,
+    7865
+   ],
+   "psimple-2041": [
+    "math_p_simple",
+    93.7,
+    4141
+   ],
+   "psimple-2061": [
+    "math_p_simple",
+    99.3,
+    7247
+   ],
+   "psimple-2072": [
+    "math_p_simple",
+    99.0,
+    3978
+   ],
+   "psimple-2073": [
+    "math_p_simple",
+    99.7,
+    510
+   ],
+   "psimple-2080": [
+    "math_p_simple",
+    98.3,
+    8246
+   ],
+   "psimple-2099": [
+    "math_p_simple",
+    91.4,
+    6541
+   ],
+   "psimple-2100": [
+    "math_p_simple",
+    99.6,
+    5859
+   ],
+   "psimple-2110": [
+    "math_p_simple",
+    97.6,
+    7960
+   ],
+   "psimple-2120": [
+    "math_p_simple",
+    99.0,
+    5097
+   ],
+   "psimple-2170": [
+    "math_p_simple",
+    95.6,
+    777
+   ],
+   "psimple-2172": [
+    "math_p_simple",
+    99.5,
+    4895
+   ],
+   "psimple-2174": [
+    "math_p_simple",
+    99.8,
+    3299
+   ],
+   "psimple-2175": [
+    "math_p_simple",
+    98.0,
+    6041
+   ],
+   "psimple-2176": [
+    "math_p_simple",
+    98.4,
+    8098
+   ],
+   "psimple-2178": [
+    "math_p_simple",
+    99.2,
+    2392
+   ],
+   "psimple-2180": [
+    "math_p_simple",
+    99.0,
+    546
+   ],
+   "psimple-2181": [
+    "math_p_simple",
+    96.2,
+    4097
+   ],
+   "psimple-2182": [
+    "math_p_simple",
+    98.2,
+    7676
+   ],
+   "psimple-2184": [
+    "math_p_simple",
+    90.4,
+    4538
+   ],
+   "psimple-2185": [
+    "math_p_simple",
+    99.0,
+    1294
+   ],
+   "psimple-2186": [
+    "math_p_simple",
+    98.9,
+    49
+   ],
+   "psimple-2187": [
+    "math_p_simple",
+    97.7,
+    7454
+   ],
+   "psimple-2188": [
+    "math_p_simple",
+    99.3,
+    8243
+   ],
+   "psimple-2190": [
+    "math_p_simple",
+    99.0,
+    7577
+   ],
+   "psimple-2191": [
+    "math_p_simple",
+    99.9,
+    1914
+   ],
+   "psimple-2194": [
+    "math_p_simple",
+    98.6,
+    5307
+   ],
+   "psimple-2195": [
+    "math_p_simple",
+    95.4,
+    489
+   ],
+   "psimple-2196": [
+    "math_p_simple",
+    98.4,
+    5235
+   ],
+   "psimple-2197": [
+    "math_p_simple",
+    98.8,
+    7786
+   ],
+   "psimple-2412": [
+    "math_p_simple",
+    99.6,
+    4008
+   ],
+   "psimple-2413": [
+    "math_p_simple",
+    99.1,
+    6276
+   ],
+   "psimple-2414": [
+    "math_p_simple",
+    99.0,
+    8258
+   ],
+   "psimple-2415": [
+    "math_p_simple",
+    99.6,
+    974
+   ],
+   "psimple-2417": [
+    "math_p_simple",
+    98.3,
+    1453
+   ],
+   "psimple-2422": [
+    "math_p_simple",
+    98.0,
+    1823
+   ],
+   "psimple-2424": [
+    "math_p_simple",
+    99.6,
+    4756
+   ],
+   "psimple-2425": [
+    "math_p_simple",
+    96.9,
+    3178
+   ],
+   "psimple-2427": [
+    "math_p_simple",
+    99.1,
+    2314
+   ],
+   "psimple-2428": [
+    "math_p_simple",
+    92.5,
+    2158
+   ],
+   "psimple-2429": [
+    "math_p_simple",
+    99.6,
+    1741
+   ],
+   "psimple-2430": [
+    "math_p_simple",
+    99.5,
+    1867
+   ],
+   "psimple-2432": [
+    "math_p_simple",
+    99.8,
+    6683
+   ],
+   "psimple-2433": [
+    "math_p_simple",
+    93.9,
+    7794
+   ],
+   "psimple-2434": [
+    "math_p_simple",
+    97.2,
+    4081
+   ],
+   "psimple-2436": [
+    "math_p_simple",
+    97.5,
+    8043
+   ],
+   "psimple-2437": [
+    "math_p_simple",
+    99.0,
+    6304
+   ],
+   "psimple-2438": [
+    "math_p_simple",
+    99.4,
+    7374
+   ],
+   "psimple-2439": [
+    "math_p_simple",
+    97.0,
+    102
+   ],
+   "psimple-2652": [
+    "math_p_simple",
+    98.0,
+    1768
+   ],
+   "psimple-2654": [
+    "math_p_simple",
+    96.6,
+    3061
+   ],
+   "psimple-2660": [
+    "math_p_simple",
+    98.1,
+    5763
+   ],
+   "psimple-2663": [
+    "math_p_simple",
+    98.9,
+    956
+   ],
+   "psimple-2664": [
+    "math_p_simple",
+    96.9,
+    1410
+   ],
+   "psimple-2665": [
+    "math_p_simple",
+    99.0,
+    771
+   ],
+   "psimple-2667": [
+    "math_p_simple",
+    99.7,
+    2785
+   ],
+   "psimple-2673": [
+    "math_p_simple",
+    99.4,
+    7901
+   ],
+   "psimple-2674": [
+    "math_p_simple",
+    97.9,
+    2262
+   ],
+   "psimple-2675": [
+    "math_p_simple",
+    98.6,
+    5390
+   ],
+   "psimple-2676": [
+    "math_p_simple",
+    93.2,
+    8045
+   ],
+   "psimple-2678": [
+    "math_p_simple",
+    97.5,
+    1998
+   ],
+   "psimple-2679": [
+    "math_p_simple",
+    99.6,
+    3706
+   ],
+   "psimple-2680": [
+    "math_p_simple",
+    97.6,
+    4096
+   ],
+   "psimple-2682": [
+    "math_p_simple",
+    96.1,
+    2050
+   ],
+   "psimple-2683": [
+    "math_p_simple",
+    99.3,
+    2868
+   ],
+   "psimple-2684": [
+    "math_p_simple",
+    98.8,
+    701
+   ],
+   "psimple-2685": [
+    "math_p_simple",
+    98.9,
+    1397
+   ],
+   "psimple-3134": [
+    "math_p_simple",
+    96.7,
+    1032
+   ],
+   "psimple-3136": [
+    "math_p_simple",
+    98.2,
+    8160
+   ],
+   "psimple-3137": [
+    "math_p_simple",
+    98.8,
+    1286
+   ],
+   "psimple-3140": [
+    "math_p_simple",
+    98.1,
+    5649
+   ],
+   "psimple-3142": [
+    "math_p_simple",
+    96.6,
+    2898
+   ],
+   "psimple-3145": [
+    "math_p_simple",
+    95.9,
+    7590
+   ],
+   "psimple-3146": [
+    "math_p_simple",
+    96.1,
+    5773
+   ],
+   "psimple-3148": [
+    "math_p_simple",
+    97.5,
+    5715
+   ],
+   "psimple-3149": [
+    "math_p_simple",
+    99.2,
+    7742
+   ],
+   "psimple-3152": [
+    "math_p_simple",
+    97.2,
+    4039
+   ],
+   "psimple-3155": [
+    "math_p_simple",
+    98.5,
+    2989
+   ],
+   "psimple-3157": [
+    "math_p_simple",
+    99.4,
+    6565
+   ],
+   "psimple-3158": [
+    "math_p_simple",
+    99.5,
+    5406
+   ],
+   "psimple-3165": [
+    "math_p_simple",
+    96.8,
+    1635
+   ],
+   "psimple-3173": [
+    "math_p_simple",
+    98.4,
+    6944
+   ],
+   "psimple-3175": [
+    "math_p_simple",
+    99.1,
+    1456
+   ],
+   "psimple-3178": [
+    "math_p_simple",
+    98.9,
+    3582
+   ],
+   "psimple-3188": [
+    "math_p_simple",
+    99.3,
+    7838
+   ],
+   "psimple-3194": [
+    "math_p_simple",
+    96.8,
+    1334
+   ],
+   "psimple-3198": [
+    "math_p_simple",
+    98.9,
+    2192
+   ],
+   "psimple-3199": [
+    "math_p_simple",
+    95.8,
+    4742
+   ],
+   "phard-1": [
+    "math_p_hard",
+    97.6,
+    7276
+   ],
+   "phard-2": [
+    "math_p_hard",
+    99.0,
+    5814
+   ],
+   "phard-3": [
+    "math_p_hard",
+    97.7,
+    6611
+   ],
+   "phard-5": [
+    "math_p_hard",
+    98.3,
+    4581
+   ],
+   "phard-8": [
+    "math_p_hard",
+    97.8,
+    4339
+   ],
+   "phard-9": [
+    "math_p_hard",
+    95.6,
+    3831
+   ],
+   "phard-10": [
+    "math_p_hard",
+    98.2,
+    433
+   ],
+   "phard-11": [
+    "math_p_hard",
+    97.5,
+    7947
+   ],
+   "phard-14": [
+    "math_p_hard",
+    93.6,
+    549
+   ],
+   "phard-15": [
+    "math_p_hard",
+    99.4,
+    7937
+   ],
+   "phard-16": [
+    "math_p_hard",
+    94.8,
+    5275
+   ],
+   "phard-17": [
+    "math_p_hard",
+    98.3,
+    2340
+   ],
+   "phard-18": [
+    "math_p_hard",
+    97.9,
+    1303
+   ],
+   "phard-22": [
+    "math_p_hard",
+    93.5,
+    4891
+   ],
+   "phard-25": [
+    "math_p_hard",
+    99.7,
+    5189
+   ],
+   "phard-242": [
+    "math_p_hard",
+    93.0,
+    5751
+   ],
+   "phard-243": [
+    "math_p_hard",
+    97.5,
+    2705
+   ],
+   "phard-245": [
+    "math_p_hard",
+    99.6,
+    5634
+   ],
+   "phard-250": [
+    "math_p_hard",
+    96.8,
+    2965
+   ],
+   "phard-254": [
+    "math_p_hard",
+    99.8,
+    1218
+   ],
+   "phard-283": [
+    "math_p_hard",
+    98.9,
+    2970
+   ],
+   "phard-289": [
+    "math_p_hard",
+    95.8,
+    1302
+   ],
+   "phard-304": [
+    "math_p_hard",
+    99.6,
+    1763
+   ],
+   "phard-325": [
+    "math_p_hard",
+    93.9,
+    3255
+   ],
+   "phard-485": [
+    "math_p_hard",
+    96.3,
+    1276
+   ],
+   "phard-491": [
+    "math_p_hard",
+    97.4,
+    6716
+   ],
+   "phard-497": [
+    "math_p_hard",
+    93.3,
+    782
+   ],
+   "phard-498": [
+    "math_p_hard",
+    96.1,
+    3360
+   ],
+   "phard-506": [
+    "math_p_hard",
+    98.6,
+    6885
+   ],
+   "phard-509": [
+    "math_p_hard",
+    95.9,
+    132
+   ],
+   "phard-513": [
+    "math_p_hard",
+    96.8,
+    5853
+   ],
+   "phard-528": [
+    "math_p_hard",
+    97.1,
+    7015
+   ],
+   "phard-552": [
+    "math_p_hard",
+    96.6,
+    3341
+   ],
+   "phard-555": [
+    "math_p_hard",
+    92.5,
+    5547
+   ],
+   "phard-569": [
+    "math_p_hard",
+    99.1,
+    4524
+   ],
+   "phard-575": [
+    "math_p_hard",
+    95.5,
+    494
+   ],
+   "phard-600": [
+    "math_p_hard",
+    97.9,
+    5570
+   ],
+   "phard-607": [
+    "math_p_hard",
+    99.5,
+    7036
+   ],
+   "phard-626": [
+    "math_p_hard",
+    91.0,
+    1876
+   ],
+   "phard-636": [
+    "math_p_hard",
+    95.8,
+    988
+   ],
+   "phard-640": [
+    "math_p_hard",
+    98.9,
+    3375
+   ],
+   "phard-725": [
+    "math_p_hard",
+    98.7,
+    224
+   ],
+   "phard-728": [
+    "math_p_hard",
+    96.0,
+    3907
+   ],
+   "phard-734": [
+    "math_p_hard",
+    90.4,
+    7366
+   ],
+   "phard-737": [
+    "math_p_hard",
+    90.3,
+    8256
+   ],
+   "phard-744": [
+    "math_p_hard",
+    98.3,
+    3892
+   ],
+   "phard-750": [
+    "math_p_hard",
+    94.0,
+    8513
+   ],
+   "phard-751": [
+    "math_p_hard",
+    92.4,
+    4235
+   ],
+   "phard-757": [
+    "math_p_hard",
+    97.5,
+    4054
+   ],
+   "phard-760": [
+    "math_p_hard",
+    93.5,
+    6784
+   ],
+   "phard-765": [
+    "math_p_hard",
+    92.8,
+    2686
+   ],
+   "phard-794": [
+    "math_p_hard",
+    90.3,
+    4968
+   ],
+   "phard-847": [
+    "math_p_hard",
+    94.3,
+    419
+   ],
+   "phard-965": [
+    "math_p_hard",
+    97.8,
+    8239
+   ],
+   "phard-966": [
+    "math_p_hard",
+    98.9,
+    7917
+   ],
+   "phard-968": [
+    "math_p_hard",
+    97.8,
+    3634
+   ],
+   "phard-969": [
+    "math_p_hard",
+    96.9,
+    5716
+   ],
+   "phard-971": [
+    "math_p_hard",
+    95.4,
+    2939
+   ],
+   "phard-974": [
+    "math_p_hard",
+    96.2,
+    679
+   ],
+   "phard-975": [
+    "math_p_hard",
+    97.7,
+    6628
+   ],
+   "phard-976": [
+    "math_p_hard",
+    98.1,
+    5492
+   ],
+   "phard-978": [
+    "math_p_hard",
+    98.5,
+    7104
+   ],
+   "phard-980": [
+    "math_p_hard",
+    92.9,
+    3081
+   ],
+   "phard-981": [
+    "math_p_hard",
+    99.0,
+    7388
+   ],
+   "phard-982": [
+    "math_p_hard",
+    98.7,
+    5465
+   ],
+   "phard-983": [
+    "math_p_hard",
+    97.2,
+    357
+   ],
+   "phard-987": [
+    "math_p_hard",
+    98.7,
+    5560
+   ],
+   "phard-990": [
+    "math_p_hard",
+    96.9,
+    175
+   ],
+   "phard-991": [
+    "math_p_hard",
+    97.6,
+    7330
+   ],
+   "phard-994": [
+    "math_p_hard",
+    97.7,
+    7685
+   ],
+   "phard-995": [
+    "math_p_hard",
+    97.7,
+    6773
+   ],
+   "phard-996": [
+    "math_p_hard",
+    98.0,
+    5536
+   ],
+   "phard-997": [
+    "math_p_hard",
+    98.3,
+    7400
+   ],
+   "phard-1005": [
+    "math_p_hard",
+    98.4,
+    2947
+   ],
+   "phard-1020": [
+    "math_p_hard",
+    94.1,
+    866
+   ],
+   "phard-1210": [
+    "math_p_hard",
+    94.0,
+    1402
+   ],
+   "phard-1211": [
+    "math_p_hard",
+    97.3,
+    5101
+   ],
+   "phard-1215": [
+    "math_p_hard",
+    91.4,
+    903
+   ],
+   "phard-1216": [
+    "math_p_hard",
+    93.7,
+    5587
+   ],
+   "phard-1219": [
+    "math_p_hard",
+    99.6,
+    8486
+   ],
+   "phard-1220": [
+    "math_p_hard",
+    93.1,
+    3810
+   ],
+   "phard-1221": [
+    "math_p_hard",
+    97.8,
+    3753
+   ],
+   "phard-1223": [
+    "math_p_hard",
+    96.1,
+    3445
+   ],
+   "phard-1226": [
+    "math_p_hard",
+    94.5,
+    7244
+   ],
+   "phard-1228": [
+    "math_p_hard",
+    98.5,
+    7695
+   ],
+   "phard-1230": [
+    "math_p_hard",
+    96.6,
+    698
+   ],
+   "phard-1689": [
+    "math_p_hard",
+    99.6,
+    364
+   ],
+   "phard-1691": [
+    "math_p_hard",
+    90.5,
+    4253
+   ],
+   "phard-1693": [
+    "math_p_hard",
+    94.7,
+    4901
+   ],
+   "phard-1694": [
+    "math_p_hard",
+    98.5,
+    3262
+   ],
+   "phard-1695": [
+    "math_p_hard",
+    98.7,
+    7474
+   ],
+   "phard-1698": [
+    "math_p_hard",
+    99.1,
+    4920
+   ],
+   "phard-1699": [
+    "math_p_hard",
+    94.5,
+    830
+   ],
+   "phard-1702": [
+    "math_p_hard",
+    94.9,
+    4472
+   ],
+   "phard-1703": [
+    "math_p_hard",
+    98.6,
+    7018
+   ],
+   "phard-1706": [
+    "math_p_hard",
+    97.2,
+    8510
+   ],
+   "phard-1707": [
+    "math_p_hard",
+    90.7,
+    2746
+   ],
+   "phard-1711": [
+    "math_p_hard",
+    95.5,
+    3109
+   ],
+   "phard-1718": [
+    "math_p_hard",
+    92.3,
+    5153
+   ],
+   "phard-1722": [
+    "math_p_hard",
+    93.9,
+    8498
+   ],
+   "phard-1738": [
+    "math_p_hard",
+    93.2,
+    584
+   ],
+   "phard-1939": [
+    "math_p_hard",
+    90.5,
+    5517
+   ],
+   "phard-1942": [
+    "math_p_hard",
+    93.5,
+    8083
+   ],
+   "phard-1958": [
+    "math_p_hard",
+    99.2,
+    4057
+   ],
+   "phard-1961": [
+    "math_p_hard",
+    99.6,
+    6800
+   ],
+   "phard-1964": [
+    "math_p_hard",
+    98.5,
+    7731
+   ],
+   "phard-1977": [
+    "math_p_hard",
+    99.0,
+    852
+   ],
+   "phard-1992": [
+    "math_p_hard",
+    98.7,
+    1978
+   ],
+   "phard-2007": [
+    "math_p_hard",
+    99.7,
+    8015
+   ],
+   "phard-2017": [
+    "math_p_hard",
+    99.6,
+    831
+   ],
+   "phard-2032": [
+    "math_p_hard",
+    98.2,
+    4464
+   ],
+   "phard-2038": [
+    "math_p_hard",
+    97.5,
+    7865
+   ],
+   "phard-2072": [
+    "math_p_hard",
+    96.8,
+    3978
+   ],
+   "phard-2080": [
+    "math_p_hard",
+    94.9,
+    8246
+   ],
+   "phard-2170": [
+    "math_p_hard",
+    95.1,
+    777
+   ],
+   "phard-2172": [
+    "math_p_hard",
+    98.7,
+    4895
+   ],
+   "phard-2173": [
+    "math_p_hard",
+    97.1,
+    6653
+   ],
+   "phard-2174": [
+    "math_p_hard",
+    96.6,
+    3299
+   ],
+   "phard-2175": [
+    "math_p_hard",
+    97.4,
+    6041
+   ],
+   "phard-2176": [
+    "math_p_hard",
+    95.8,
+    8098
+   ],
+   "phard-2178": [
+    "math_p_hard",
+    98.8,
+    2392
+   ],
+   "phard-2182": [
+    "math_p_hard",
+    95.0,
+    7676
+   ],
+   "phard-2184": [
+    "math_p_hard",
+    92.9,
+    4538
+   ],
+   "phard-2185": [
+    "math_p_hard",
+    97.5,
+    1294
+   ],
+   "phard-2191": [
+    "math_p_hard",
+    97.2,
+    1914
+   ],
+   "phard-2194": [
+    "math_p_hard",
+    99.8,
+    5307
+   ],
+   "phard-2195": [
+    "math_p_hard",
+    93.6,
+    489
+   ],
+   "phard-2412": [
+    "math_p_hard",
+    99.6,
+    4008
+   ],
+   "phard-2413": [
+    "math_p_hard",
+    97.2,
+    6276
+   ],
+   "phard-2414": [
+    "math_p_hard",
+    99.0,
+    8258
+   ],
+   "phard-2415": [
+    "math_p_hard",
+    98.5,
+    974
+   ],
+   "phard-2420": [
+    "math_p_hard",
+    94.9,
+    6140
+   ],
+   "phard-2422": [
+    "math_p_hard",
+    97.0,
+    1823
+   ],
+   "phard-2424": [
+    "math_p_hard",
+    97.9,
+    4756
+   ],
+   "phard-2425": [
+    "math_p_hard",
+    93.6,
+    3178
+   ],
+   "phard-2427": [
+    "math_p_hard",
+    94.2,
+    2314
+   ],
+   "phard-2429": [
+    "math_p_hard",
+    99.4,
+    1741
+   ],
+   "phard-2430": [
+    "math_p_hard",
+    98.4,
+    1867
+   ],
+   "phard-2431": [
+    "math_p_hard",
+    94.3,
+    1202
+   ],
+   "phard-2432": [
+    "math_p_hard",
+    91.5,
+    6683
+   ],
+   "phard-2433": [
+    "math_p_hard",
+    98.3,
+    7794
+   ],
+   "phard-2434": [
+    "math_p_hard",
+    95.4,
+    4081
+   ],
+   "phard-2436": [
+    "math_p_hard",
+    97.5,
+    8043
+   ],
+   "phard-2437": [
+    "math_p_hard",
+    95.5,
+    6304
+   ],
+   "phard-2438": [
+    "math_p_hard",
+    95.9,
+    7374
+   ],
+   "phard-2439": [
+    "math_p_hard",
+    90.1,
+    102
+   ],
+   "phard-2652": [
+    "math_p_hard",
+    92.5,
+    1768
+   ],
+   "phard-2654": [
+    "math_p_hard",
+    98.7,
+    3061
+   ],
+   "phard-2660": [
+    "math_p_hard",
+    97.2,
+    5763
+   ],
+   "phard-2663": [
+    "math_p_hard",
+    95.7,
+    956
+   ],
+   "phard-2667": [
+    "math_p_hard",
+    93.9,
+    2785
+   ],
+   "phard-2673": [
+    "math_p_hard",
+    91.4,
+    7901
+   ],
+   "phard-2674": [
+    "math_p_hard",
+    97.9,
+    2262
+   ],
+   "phard-2678": [
+    "math_p_hard",
+    96.9,
+    1998
+   ],
+   "phard-2679": [
+    "math_p_hard",
+    95.5,
+    3706
+   ],
+   "phard-2680": [
+    "math_p_hard",
+    95.2,
+    4096
+   ],
+   "phard-2682": [
+    "math_p_hard",
+    91.8,
+    2050
+   ],
+   "phard-2683": [
+    "math_p_hard",
+    93.4,
+    2868
+   ],
+   "phard-2684": [
+    "math_p_hard",
+    97.1,
+    701
+   ],
+   "phard-2685": [
+    "math_p_hard",
+    93.8,
+    1397
+   ],
+   "phard-3134": [
+    "math_p_hard",
+    97.3,
+    1032
+   ],
+   "phard-3136": [
+    "math_p_hard",
+    99.1,
+    8160
+   ],
+   "phard-3137": [
+    "math_p_hard",
+    94.7,
+    1286
+   ],
+   "phard-3140": [
+    "math_p_hard",
+    99.1,
+    5649
+   ],
+   "phard-3142": [
+    "math_p_hard",
+    98.5,
+    2898
+   ],
+   "phard-3145": [
+    "math_p_hard",
+    97.5,
+    7590
+   ],
+   "phard-3146": [
+    "math_p_hard",
+    98.4,
+    5773
+   ],
+   "phard-3149": [
+    "math_p_hard",
+    98.4,
+    7742
+   ],
+   "phard-3152": [
+    "math_p_hard",
+    96.7,
+    4039
+   ],
+   "phard-3155": [
+    "math_p_hard",
+    94.6,
+    2989
+   ],
+   "phard-3157": [
+    "math_p_hard",
+    94.0,
+    6565
+   ],
+   "phard-3158": [
+    "math_p_hard",
+    99.5,
+    5406
+   ],
+   "phard-3165": [
+    "math_p_hard",
+    90.1,
+    1635
+   ],
+   "phard-3173": [
+    "math_p_hard",
+    98.4,
+    6944
+   ],
+   "phard-3175": [
+    "math_p_hard",
+    99.1,
+    1456
+   ],
+   "phard-3178": [
+    "math_p_hard",
+    98.9,
+    3582
+   ],
+   "phard-3194": [
+    "math_p_hard",
+    96.0,
+    1334
+   ],
+   "phard-3198": [
+    "math_p_hard",
+    98.0,
+    2192
+   ],
+   "porig-1": [
+    "math_p_orig",
+    100.0,
+    7276
+   ],
+   "porig-2": [
+    "math_p_orig",
+    100.0,
+    5814
+   ],
+   "porig-3": [
+    "math_p_orig",
+    100.0,
+    6611
+   ],
+   "porig-5": [
+    "math_p_orig",
+    100.0,
+    4581
+   ],
+   "porig-6": [
+    "math_p_orig",
+    100.0,
+    6484
+   ],
+   "porig-8": [
+    "math_p_orig",
+    100.0,
+    4339
+   ],
+   "porig-9": [
+    "math_p_orig",
+    100.0,
+    3831
+   ],
+   "porig-10": [
+    "math_p_orig",
+    100.0,
+    433
+   ],
+   "porig-11": [
+    "math_p_orig",
+    100.0,
+    7947
+   ],
+   "porig-13": [
+    "math_p_orig",
+    100.0,
+    6459
+   ],
+   "porig-14": [
+    "math_p_orig",
+    100.0,
+    549
+   ],
+   "porig-15": [
+    "math_p_orig",
+    100.0,
+    7937
+   ],
+   "porig-16": [
+    "math_p_orig",
+    100.0,
+    5275
+   ],
+   "porig-17": [
+    "math_p_orig",
+    99.9,
+    2340
+   ],
+   "porig-18": [
+    "math_p_orig",
+    100.0,
+    1303
+   ],
+   "porig-19": [
+    "math_p_orig",
+    100.0,
+    4227
+   ],
+   "porig-20": [
+    "math_p_orig",
+    100.0,
+    6899
+   ],
+   "porig-22": [
+    "math_p_orig",
+    100.0,
+    4891
+   ],
+   "porig-25": [
+    "math_p_orig",
+    100.0,
+    5189
+   ],
+   "porig-242": [
+    "math_p_orig",
+    100.0,
+    5751
+   ],
+   "porig-243": [
+    "math_p_orig",
+    100.0,
+    2705
+   ],
+   "porig-245": [
+    "math_p_orig",
+    100.0,
+    5634
+   ],
+   "porig-246": [
+    "math_p_orig",
+    100.0,
+    7422
+   ],
+   "porig-249": [
+    "math_p_orig",
+    99.8,
+    2438
+   ],
+   "porig-250": [
+    "math_p_orig",
+    100.0,
+    2965
+   ],
+   "porig-254": [
+    "math_p_orig",
+    100.0,
+    1218
+   ],
+   "porig-256": [
+    "math_p_orig",
+    100.0,
+    5653
+   ],
+   "porig-259": [
+    "math_p_orig",
+    100.0,
+    5135
+   ],
+   "porig-262": [
+    "math_p_orig",
+    100.0,
+    3156
+   ],
+   "porig-267": [
+    "math_p_orig",
+    100.0,
+    6591
+   ],
+   "porig-270": [
+    "math_p_orig",
+    100.0,
+    5382
+   ],
+   "porig-271": [
+    "math_p_orig",
+    99.5,
+    3867
+   ],
+   "porig-282": [
+    "math_p_orig",
+    100.0,
+    1474
+   ],
+   "porig-283": [
+    "math_p_orig",
+    100.0,
+    2970
+   ],
+   "porig-289": [
+    "math_p_orig",
+    100.0,
+    1302
+   ],
+   "porig-293": [
+    "math_p_orig",
+    100.0,
+    1929
+   ],
+   "porig-304": [
+    "math_p_orig",
+    99.8,
+    1763
+   ],
+   "porig-325": [
+    "math_p_orig",
+    100.0,
+    3255
+   ],
+   "porig-340": [
+    "math_p_orig",
+    100.0,
+    2151
+   ],
+   "porig-341": [
+    "math_p_orig",
+    100.0,
+    2234
+   ],
+   "porig-366": [
+    "math_p_orig",
+    100.0,
+    6869
+   ],
+   "porig-485": [
+    "math_p_orig",
+    100.0,
+    1276
+   ],
+   "porig-491": [
+    "math_p_orig",
+    100.0,
+    6716
+   ],
+   "porig-497": [
+    "math_p_orig",
+    100.0,
+    782
+   ],
+   "porig-498": [
+    "math_p_orig",
+    100.0,
+    3360
+   ],
+   "porig-506": [
+    "math_p_orig",
+    100.0,
+    6885
+   ],
+   "porig-509": [
+    "math_p_orig",
+    100.0,
+    132
+   ],
+   "porig-513": [
+    "math_p_orig",
+    100.0,
+    5853
+   ],
+   "porig-528": [
+    "math_p_orig",
+    100.0,
+    7015
+   ],
+   "porig-552": [
+    "math_p_orig",
+    100.0,
+    3341
+   ],
+   "porig-555": [
+    "math_p_orig",
+    100.0,
+    5547
+   ],
+   "porig-567": [
+    "math_p_orig",
+    100.0,
+    2467
+   ],
+   "porig-569": [
+    "math_p_orig",
+    100.0,
+    4524
+   ],
+   "porig-575": [
+    "math_p_orig",
+    100.0,
+    494
+   ],
+   "porig-590": [
+    "math_p_orig",
+    100.0,
+    6258
+   ],
+   "porig-592": [
+    "math_p_orig",
+    100.0,
+    4419
+   ],
+   "porig-600": [
+    "math_p_orig",
+    100.0,
+    5570
+   ],
+   "porig-607": [
+    "math_p_orig",
+    100.0,
+    7036
+   ],
+   "porig-626": [
+    "math_p_orig",
+    100.0,
+    1876
+   ],
+   "porig-636": [
+    "math_p_orig",
+    100.0,
+    988
+   ],
+   "porig-640": [
+    "math_p_orig",
+    100.0,
+    3375
+   ],
+   "porig-725": [
+    "math_p_orig",
+    100.0,
+    224
+   ],
+   "porig-728": [
+    "math_p_orig",
+    100.0,
+    3907
+   ],
+   "porig-729": [
+    "math_p_orig",
+    100.0,
+    2335
+   ],
+   "porig-734": [
+    "math_p_orig",
+    100.0,
+    7366
+   ],
+   "porig-736": [
+    "math_p_orig",
+    100.0,
+    2465
+   ],
+   "porig-737": [
+    "math_p_orig",
+    100.0,
+    8256
+   ],
+   "porig-739": [
+    "math_p_orig",
+    100.0,
+    984
+   ],
+   "porig-741": [
+    "math_p_orig",
+    100.0,
+    1560
+   ],
+   "porig-743": [
+    "math_p_orig",
+    100.0,
+    2221
+   ],
+   "porig-744": [
+    "math_p_orig",
+    99.9,
+    3892
+   ],
+   "porig-746": [
+    "math_p_orig",
+    100.0,
+    5766
+   ],
+   "porig-748": [
+    "math_p_orig",
+    99.9,
+    7269
+   ],
+   "porig-749": [
+    "math_p_orig",
+    100.0,
+    7290
+   ],
+   "porig-750": [
+    "math_p_orig",
+    100.0,
+    8513
+   ],
+   "porig-751": [
+    "math_p_orig",
+    100.0,
+    4235
+   ],
+   "porig-757": [
+    "math_p_orig",
+    100.0,
+    4054
+   ],
+   "porig-759": [
+    "math_p_orig",
+    100.0,
+    5147
+   ],
+   "porig-760": [
+    "math_p_orig",
+    100.0,
+    6784
+   ],
+   "porig-763": [
+    "math_p_orig",
+    100.0,
+    2216
+   ],
+   "porig-765": [
+    "math_p_orig",
+    100.0,
+    2686
+   ],
+   "porig-794": [
+    "math_p_orig",
+    100.0,
+    4968
+   ],
+   "porig-847": [
+    "math_p_orig",
+    100.0,
+    419
+   ],
+   "porig-965": [
+    "math_p_orig",
+    100.0,
+    8239
+   ],
+   "porig-966": [
+    "math_p_orig",
+    100.0,
+    7917
+   ],
+   "porig-968": [
+    "math_p_orig",
+    100.0,
+    3634
+   ],
+   "porig-969": [
+    "math_p_orig",
+    100.0,
+    5716
+   ],
+   "porig-971": [
+    "math_p_orig",
+    100.0,
+    2939
+   ],
+   "porig-974": [
+    "math_p_orig",
+    100.0,
+    679
+   ],
+   "porig-975": [
+    "math_p_orig",
+    100.0,
+    6628
+   ],
+   "porig-976": [
+    "math_p_orig",
+    100.0,
+    5492
+   ],
+   "porig-978": [
+    "math_p_orig",
+    99.8,
+    7104
+   ],
+   "porig-980": [
+    "math_p_orig",
+    100.0,
+    3081
+   ],
+   "porig-981": [
+    "math_p_orig",
+    100.0,
+    7388
+   ],
+   "porig-982": [
+    "math_p_orig",
+    100.0,
+    5465
+   ],
+   "porig-983": [
+    "math_p_orig",
+    100.0,
+    357
+   ],
+   "porig-985": [
+    "math_p_orig",
+    100.0,
+    7754
+   ],
+   "porig-987": [
+    "math_p_orig",
+    100.0,
+    5560
+   ],
+   "porig-990": [
+    "math_p_orig",
+    100.0,
+    175
+   ],
+   "porig-991": [
+    "math_p_orig",
+    100.0,
+    7330
+   ],
+   "porig-994": [
+    "math_p_orig",
+    100.0,
+    7685
+   ],
+   "porig-995": [
+    "math_p_orig",
+    100.0,
+    6773
+   ],
+   "porig-996": [
+    "math_p_orig",
+    100.0,
+    5536
+   ],
+   "porig-997": [
+    "math_p_orig",
+    100.0,
+    7400
+   ],
+   "porig-1005": [
+    "math_p_orig",
+    100.0,
+    2947
+   ],
+   "porig-1020": [
+    "math_p_orig",
+    100.0,
+    866
+   ],
+   "porig-1206": [
+    "math_p_orig",
+    100.0,
+    3533
+   ],
+   "porig-1208": [
+    "math_p_orig",
+    100.0,
+    7799
+   ],
+   "porig-1209": [
+    "math_p_orig",
+    100.0,
+    4018
+   ],
+   "porig-1210": [
+    "math_p_orig",
+    100.0,
+    1402
+   ],
+   "porig-1211": [
+    "math_p_orig",
+    99.8,
+    5101
+   ],
+   "porig-1213": [
+    "math_p_orig",
+    100.0,
+    4346
+   ],
+   "porig-1214": [
+    "math_p_orig",
+    100.0,
+    2599
+   ],
+   "porig-1215": [
+    "math_p_orig",
+    100.0,
+    903
+   ],
+   "porig-1216": [
+    "math_p_orig",
+    100.0,
+    5587
+   ],
+   "porig-1217": [
+    "math_p_orig",
+    100.0,
+    7775
+   ],
+   "porig-1218": [
+    "math_p_orig",
+    100.0,
+    2714
+   ],
+   "porig-1219": [
+    "math_p_orig",
+    100.0,
+    8486
+   ],
+   "porig-1220": [
+    "math_p_orig",
+    100.0,
+    3810
+   ],
+   "porig-1221": [
+    "math_p_orig",
+    100.0,
+    3753
+   ],
+   "porig-1222": [
+    "math_p_orig",
+    100.0,
+    304
+   ],
+   "porig-1223": [
+    "math_p_orig",
+    100.0,
+    3445
+   ],
+   "porig-1224": [
+    "math_p_orig",
+    100.0,
+    3713
+   ],
+   "porig-1226": [
+    "math_p_orig",
+    99.7,
+    7244
+   ],
+   "porig-1227": [
+    "math_p_orig",
+    100.0,
+    2735
+   ],
+   "porig-1228": [
+    "math_p_orig",
+    100.0,
+    7695
+   ],
+   "porig-1229": [
+    "math_p_orig",
+    100.0,
+    7139
+   ],
+   "porig-1230": [
+    "math_p_orig",
+    100.0,
+    698
+   ],
+   "porig-1688": [
+    "math_p_orig",
+    100.0,
+    7213
+   ],
+   "porig-1689": [
+    "math_p_orig",
+    100.0,
+    364
+   ],
+   "porig-1691": [
+    "math_p_orig",
+    100.0,
+    4253
+   ],
+   "porig-1693": [
+    "math_p_orig",
+    100.0,
+    4901
+   ],
+   "porig-1694": [
+    "math_p_orig",
+    100.0,
+    3262
+   ],
+   "porig-1695": [
+    "math_p_orig",
+    100.0,
+    7474
+   ],
+   "porig-1697": [
+    "math_p_orig",
+    100.0,
+    1886
+   ],
+   "porig-1698": [
+    "math_p_orig",
+    100.0,
+    4920
+   ],
+   "porig-1699": [
+    "math_p_orig",
+    100.0,
+    830
+   ],
+   "porig-1702": [
+    "math_p_orig",
+    100.0,
+    4472
+   ],
+   "porig-1703": [
+    "math_p_orig",
+    100.0,
+    7018
+   ],
+   "porig-1706": [
+    "math_p_orig",
+    99.8,
+    8510
+   ],
+   "porig-1707": [
+    "math_p_orig",
+    100.0,
+    2746
+   ],
+   "porig-1711": [
+    "math_p_orig",
+    100.0,
+    3109
+   ],
+   "porig-1712": [
+    "math_p_orig",
+    100.0,
+    1335
+   ],
+   "porig-1718": [
+    "math_p_orig",
+    100.0,
+    5153
+   ],
+   "porig-1722": [
+    "math_p_orig",
+    100.0,
+    8498
+   ],
+   "porig-1724": [
+    "math_p_orig",
+    100.0,
+    2400
+   ],
+   "porig-1727": [
+    "math_p_orig",
+    100.0,
+    6188
+   ],
+   "porig-1738": [
+    "math_p_orig",
+    100.0,
+    584
+   ],
+   "porig-1748": [
+    "math_p_orig",
+    100.0,
+    1904
+   ],
+   "porig-1939": [
+    "math_p_orig",
+    100.0,
+    5517
+   ],
+   "porig-1940": [
+    "math_p_orig",
+    100.0,
+    7877
+   ],
+   "porig-1942": [
+    "math_p_orig",
+    100.0,
+    8083
+   ],
+   "porig-1958": [
+    "math_p_orig",
+    100.0,
+    4057
+   ],
+   "porig-1961": [
+    "math_p_orig",
+    100.0,
+    6800
+   ],
+   "porig-1964": [
+    "math_p_orig",
+    99.7,
+    7731
+   ],
+   "porig-1977": [
+    "math_p_orig",
+    100.0,
+    852
+   ],
+   "porig-1982": [
+    "math_p_orig",
+    100.0,
+    2106
+   ],
+   "porig-1992": [
+    "math_p_orig",
+    100.0,
+    1978
+   ],
+   "porig-1997": [
+    "math_p_orig",
+    99.9,
+    4321
+   ],
+   "porig-2007": [
+    "math_p_orig",
+    100.0,
+    8015
+   ],
+   "porig-2017": [
+    "math_p_orig",
+    100.0,
+    831
+   ],
+   "porig-2032": [
+    "math_p_orig",
+    100.0,
+    4464
+   ],
+   "porig-2038": [
+    "math_p_orig",
+    100.0,
+    7865
+   ],
+   "porig-2041": [
+    "math_p_orig",
+    100.0,
+    4141
+   ],
+   "porig-2061": [
+    "math_p_orig",
+    100.0,
+    7247
+   ],
+   "porig-2072": [
+    "math_p_orig",
+    100.0,
+    3978
+   ],
+   "porig-2073": [
+    "math_p_orig",
+    100.0,
+    510
+   ],
+   "porig-2080": [
+    "math_p_orig",
+    100.0,
+    8246
+   ],
+   "porig-2099": [
+    "math_p_orig",
+    100.0,
+    6541
+   ],
+   "porig-2100": [
+    "math_p_orig",
+    100.0,
+    5859
+   ],
+   "porig-2110": [
+    "math_p_orig",
+    100.0,
+    7960
+   ],
+   "porig-2120": [
+    "math_p_orig",
+    100.0,
+    6839
+   ],
+   "porig-2170": [
+    "math_p_orig",
+    99.4,
+    777
+   ],
+   "porig-2172": [
+    "math_p_orig",
+    100.0,
+    4895
+   ],
+   "porig-2173": [
+    "math_p_orig",
+    100.0,
+    6653
+   ],
+   "porig-2174": [
+    "math_p_orig",
+    100.0,
+    3299
+   ],
+   "porig-2175": [
+    "math_p_orig",
+    100.0,
+    6041
+   ],
+   "porig-2176": [
+    "math_p_orig",
+    100.0,
+    8098
+   ],
+   "porig-2178": [
+    "math_p_orig",
+    99.8,
+    2392
+   ],
+   "porig-2180": [
+    "math_p_orig",
+    100.0,
+    546
+   ],
+   "porig-2181": [
+    "math_p_orig",
+    96.7,
+    4097
+   ],
+   "porig-2182": [
+    "math_p_orig",
+    100.0,
+    7676
+   ],
+   "porig-2184": [
+    "math_p_orig",
+    100.0,
+    4538
+   ],
+   "porig-2185": [
+    "math_p_orig",
+    100.0,
+    1294
+   ],
+   "porig-2186": [
+    "math_p_orig",
+    100.0,
+    49
+   ],
+   "porig-2187": [
+    "math_p_orig",
+    100.0,
+    7454
+   ],
+   "porig-2188": [
+    "math_p_orig",
+    100.0,
+    8243
+   ],
+   "porig-2190": [
+    "math_p_orig",
+    100.0,
+    7577
+   ],
+   "porig-2191": [
+    "math_p_orig",
+    100.0,
+    1914
+   ],
+   "porig-2194": [
+    "math_p_orig",
+    100.0,
+    5307
+   ],
+   "porig-2195": [
+    "math_p_orig",
+    100.0,
+    489
+   ],
+   "porig-2196": [
+    "math_p_orig",
+    100.0,
+    5235
+   ],
+   "porig-2197": [
+    "math_p_orig",
+    100.0,
+    7786
+   ],
+   "porig-2412": [
+    "math_p_orig",
+    100.0,
+    4008
+   ],
+   "porig-2413": [
+    "math_p_orig",
+    99.8,
+    6276
+   ],
+   "porig-2414": [
+    "math_p_orig",
+    100.0,
+    8258
+   ],
+   "porig-2415": [
+    "math_p_orig",
+    100.0,
+    974
+   ],
+   "porig-2417": [
+    "math_p_orig",
+    100.0,
+    1453
+   ],
+   "porig-2420": [
+    "math_p_orig",
+    100.0,
+    6140
+   ],
+   "porig-2422": [
+    "math_p_orig",
+    100.0,
+    1823
+   ],
+   "porig-2424": [
+    "math_p_orig",
+    100.0,
+    4756
+   ],
+   "porig-2425": [
+    "math_p_orig",
+    100.0,
+    3178
+   ],
+   "porig-2427": [
+    "math_p_orig",
+    100.0,
+    2314
+   ],
+   "porig-2428": [
+    "math_p_orig",
+    100.0,
+    2158
+   ],
+   "porig-2429": [
+    "math_p_orig",
+    99.9,
+    1741
+   ],
+   "porig-2430": [
+    "math_p_orig",
+    99.8,
+    1867
+   ],
+   "porig-2431": [
+    "math_p_orig",
+    100.0,
+    1202
+   ],
+   "porig-2432": [
+    "math_p_orig",
+    100.0,
+    6683
+   ],
+   "porig-2433": [
+    "math_p_orig",
+    100.0,
+    7794
+   ],
+   "porig-2434": [
+    "math_p_orig",
+    100.0,
+    4081
+   ],
+   "porig-2436": [
+    "math_p_orig",
+    100.0,
+    8043
+   ],
+   "porig-2437": [
+    "math_p_orig",
+    99.9,
+    6304
+   ],
+   "porig-2438": [
+    "math_p_orig",
+    100.0,
+    7374
+   ],
+   "porig-2439": [
+    "math_p_orig",
+    100.0,
+    102
+   ],
+   "porig-2652": [
+    "math_p_orig",
+    100.0,
+    1768
+   ],
+   "porig-2654": [
+    "math_p_orig",
+    100.0,
+    3061
+   ],
+   "porig-2656": [
+    "math_p_orig",
+    100.0,
+    2922
+   ],
+   "porig-2657": [
+    "math_p_orig",
+    100.0,
+    7787
+   ],
+   "porig-2660": [
+    "math_p_orig",
+    100.0,
+    5763
+   ],
+   "porig-2661": [
+    "math_p_orig",
+    99.8,
+    1933
+   ],
+   "porig-2663": [
+    "math_p_orig",
+    100.0,
+    956
+   ],
+   "porig-2664": [
+    "math_p_orig",
+    100.0,
+    1410
+   ],
+   "porig-2665": [
+    "math_p_orig",
+    100.0,
+    771
+   ],
+   "porig-2667": [
+    "math_p_orig",
+    100.0,
+    2785
+   ],
+   "porig-2673": [
+    "math_p_orig",
+    100.0,
+    7901
+   ],
+   "porig-2674": [
+    "math_p_orig",
+    100.0,
+    2262
+   ],
+   "porig-2675": [
+    "math_p_orig",
+    100.0,
+    5390
+   ],
+   "porig-2676": [
+    "math_p_orig",
+    100.0,
+    8045
+   ],
+   "porig-2678": [
+    "math_p_orig",
+    100.0,
+    1998
+   ],
+   "porig-2679": [
+    "math_p_orig",
+    100.0,
+    3706
+   ],
+   "porig-2680": [
+    "math_p_orig",
+    100.0,
+    4096
+   ],
+   "porig-2682": [
+    "math_p_orig",
+    100.0,
+    2050
+   ],
+   "porig-2683": [
+    "math_p_orig",
+    100.0,
+    2868
+   ],
+   "porig-2684": [
+    "math_p_orig",
+    100.0,
+    701
+   ],
+   "porig-2685": [
+    "math_p_orig",
+    100.0,
+    1397
+   ],
+   "porig-3134": [
+    "math_p_orig",
+    100.0,
+    1032
+   ],
+   "porig-3136": [
+    "math_p_orig",
+    100.0,
+    8160
+   ],
+   "porig-3137": [
+    "math_p_orig",
+    99.7,
+    1286
+   ],
+   "porig-3140": [
+    "math_p_orig",
+    100.0,
+    5649
+   ],
+   "porig-3142": [
+    "math_p_orig",
+    100.0,
+    2898
+   ],
+   "porig-3145": [
+    "math_p_orig",
+    100.0,
+    7590
+   ],
+   "porig-3146": [
+    "math_p_orig",
+    100.0,
+    5773
+   ],
+   "porig-3148": [
+    "math_p_orig",
+    100.0,
+    5715
+   ],
+   "porig-3149": [
+    "math_p_orig",
+    100.0,
+    7742
+   ],
+   "porig-3152": [
+    "math_p_orig",
+    99.6,
+    4039
+   ],
+   "porig-3155": [
+    "math_p_orig",
+    100.0,
+    2989
+   ],
+   "porig-3157": [
+    "math_p_orig",
+    100.0,
+    6565
+   ],
+   "porig-3158": [
+    "math_p_orig",
+    100.0,
+    5406
+   ],
+   "porig-3165": [
+    "math_p_orig",
+    100.0,
+    1635
+   ],
+   "porig-3173": [
+    "math_p_orig",
+    100.0,
+    6944
+   ],
+   "porig-3175": [
+    "math_p_orig",
+    100.0,
+    1456
+   ],
+   "porig-3178": [
+    "math_p_orig",
+    100.0,
+    3582
+   ],
+   "porig-3188": [
+    "math_p_orig",
+    100.0,
+    7838
+   ],
+   "porig-3194": [
+    "math_p_orig",
+    100.0,
+    1334
+   ],
+   "porig-3198": [
+    "math_p_orig",
+    100.0,
+    2192
+   ],
+   "porig-3199": [
+    "math_p_orig",
+    100.0,
+    4742
+   ]
+  },
+  "drop_rows": [
+   49,
+   102,
+   132,
+   175,
+   224,
+   304,
+   357,
+   364,
+   419,
+   433,
+   489,
+   494,
+   510,
+   546,
+   549,
+   584,
+   679,
+   698,
+   701,
+   771,
+   777,
+   782,
+   830,
+   831,
+   852,
+   866,
+   903,
+   956,
+   974,
+   984,
+   988,
+   1032,
+   1202,
+   1218,
+   1276,
+   1286,
+   1294,
+   1302,
+   1303,
+   1334,
+   1335,
+   1397,
+   1402,
+   1410,
+   1453,
+   1456,
+   1474,
+   1560,
+   1635,
+   1741,
+   1763,
+   1768,
+   1823,
+   1867,
+   1876,
+   1886,
+   1904,
+   1914,
+   1929,
+   1933,
+   1978,
+   1998,
+   2050,
+   2106,
+   2151,
+   2158,
+   2192,
+   2216,
+   2221,
+   2234,
+   2262,
+   2314,
+   2335,
+   2340,
+   2392,
+   2400,
+   2438,
+   2465,
+   2467,
+   2599,
+   2686,
+   2705,
+   2714,
+   2735,
+   2746,
+   2785,
+   2868,
+   2898,
+   2922,
+   2939,
+   2947,
+   2965,
+   2970,
+   2989,
+   3061,
+   3081,
+   3109,
+   3156,
+   3178,
+   3255,
+   3262,
+   3299,
+   3341,
+   3360,
+   3375,
+   3445,
+   3533,
+   3582,
+   3634,
+   3706,
+   3713,
+   3753,
+   3810,
+   3831,
+   3867,
+   3892,
+   3907,
+   3978,
+   4008,
+   4018,
+   4039,
+   4054,
+   4057,
+   4081,
+   4096,
+   4097,
+   4141,
+   4227,
+   4235,
+   4253,
+   4321,
+   4339,
+   4346,
+   4419,
+   4464,
+   4472,
+   4524,
+   4538,
+   4581,
+   4742,
+   4756,
+   4891,
+   4895,
+   4901,
+   4920,
+   4968,
+   5097,
+   5101,
+   5135,
+   5147,
+   5153,
+   5189,
+   5235,
+   5275,
+   5307,
+   5382,
+   5390,
+   5406,
+   5465,
+   5492,
+   5517,
+   5536,
+   5547,
+   5560,
+   5570,
+   5587,
+   5634,
+   5649,
+   5653,
+   5715,
+   5716,
+   5751,
+   5763,
+   5766,
+   5773,
+   5814,
+   5853,
+   5859,
+   6041,
+   6140,
+   6188,
+   6258,
+   6276,
+   6304,
+   6459,
+   6484,
+   6541,
+   6565,
+   6591,
+   6611,
+   6628,
+   6653,
+   6683,
+   6716,
+   6773,
+   6784,
+   6800,
+   6839,
+   6869,
+   6885,
+   6899,
+   6944,
+   7015,
+   7018,
+   7036,
+   7104,
+   7139,
+   7213,
+   7244,
+   7247,
+   7269,
+   7276,
+   7290,
+   7330,
+   7366,
+   7374,
+   7388,
+   7400,
+   7422,
+   7454,
+   7474,
+   7577,
+   7590,
+   7676,
+   7685,
+   7695,
+   7731,
+   7742,
+   7754,
+   7775,
+   7786,
+   7787,
+   7794,
+   7799,
+   7838,
+   7865,
+   7877,
+   7901,
+   7917,
+   7937,
+   7947,
+   7960,
+   8015,
+   8043,
+   8045,
+   8083,
+   8098,
+   8160,
+   8239,
+   8243,
+   8246,
+   8256,
+   8258,
+   8486,
+   8498,
+   8510,
+   8513
+  ]
+ },
+ "simplelr_abel_gsm8k_level1": {
+  "n_train": 8388,
+  "hits": {
+   "psimple-3173": [
+    "math_p_simple",
+    90.6,
+    644
+   ],
+   "phard-3173": [
+    "math_p_hard",
+    92.2,
+    644
+   ],
+   "porig-3173": [
+    "math_p_orig",
+    90.6,
+    644
+   ]
+  },
+  "drop_rows": [
+   644
+  ]
+ },
+ "simplelr_qwen_gsm8k_level1": {
+  "n_train": 8388,
+  "hits": {
+   "psimple-3173": [
+    "math_p_simple",
+    90.6,
+    644
+   ],
+   "phard-3173": [
+    "math_p_hard",
+    92.2,
+    644
+   ],
+   "porig-3173": [
+    "math_p_orig",
+    90.6,
+    644
+   ]
+  },
+  "drop_rows": [
+   644
+  ]
+ }
+}

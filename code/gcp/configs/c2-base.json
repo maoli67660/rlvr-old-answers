@@ -1,0 +1,23 @@
+{
+ "sets": [
+  "fresh_orig",
+  "fresh_pert"
+ ],
+ "limit": 0,
+ "n": 32,
+ "temp": 0.6,
+ "top_p": 0.95,
+ "max_tokens": 3072,
+ "dtype": "bfloat16",
+ "seed": 0,
+ "chunk": 100,
+ "vllm_spec": "vllm",
+ "timeout_min": 240,
+ "jobs": [
+  {
+   "model": "gs://BUCKET/models/Qwen2.5-1.5B-c2A",
+   "template": "abel",
+   "tag": "c2_base"
+  }
+ ]
+}

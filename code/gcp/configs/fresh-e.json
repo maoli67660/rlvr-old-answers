@@ -1,0 +1,28 @@
+{
+ "sets": [
+  "fresh_orig",
+  "fresh_pert"
+ ],
+ "limit": 0,
+ "n": 16,
+ "temp": 0.6,
+ "top_p": 0.95,
+ "max_tokens": 3072,
+ "dtype": "bfloat16",
+ "seed": 0,
+ "chunk": 100,
+ "vllm_spec": "vllm",
+ "timeout_min": 240,
+ "jobs": [
+  {
+   "model": "unsloth/Meta-Llama-3.1-8B",
+   "template": "abel",
+   "tag": "fr_llama_base"
+  },
+  {
+   "model": "hkust-nlp/Llama-3.1-8B-SimpleRL-Zoo",
+   "template": "abel",
+   "tag": "fr_llama_rl"
+  }
+ ]
+}

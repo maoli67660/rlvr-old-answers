@@ -1,0 +1,26 @@
+{
+ "mode": "prior",
+ "sets": [],
+ "n": 1,
+ "temp": 0,
+ "top_p": 1,
+ "max_tokens": 1,
+ "max_model_len": 4096,
+ "dtype": "bfloat16",
+ "seed": 0,
+ "vllm_spec": "vllm",
+ "timeout_min": 40,
+ "jobs": [
+  {
+   "model": "hkust-nlp/Llama-3.1-8B-SimpleRL-Zoo",
+   "template": "abel",
+   "tag": "prior_llama_rl"
+  },
+  {
+   "model": "hkust-nlp/DeepSeek-Math-7B-SimpleRL-Zoo",
+   "template": "qwen-boxed",
+   "tag": "prior_ds_rl",
+   "tokenizer": "tokenizers/deepseek-math-7b-simplerl"
+  }
+ ]
+}
